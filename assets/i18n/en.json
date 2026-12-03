@@ -28,29 +28,29 @@
     "blog": {
       "kicker": "View-count ranking",
       "title": "Best-Sellers! And Yes, Here Are the View Counts",
-      "intro": "744 page views over the last month · as of Nov 15, 2026 · ordered by the Oopy console. The number beside each essay is its 1-month views and its share of all page views.",
+      "intro": "1,166 page views over the last month · as of Dec 3, 2026 · ordered by the Oopy console. The number beside each essay is its 1-month views and its share of all page views.",
       "cta": "Read more on the blog",
       "newsletterCta": "Subscribe to Newsletter",
       "entries": {
+        "sohak": {
+          "title": "Not the Great Learning but the Small Learning",
+          "subtitle": "A letter to everyone three days before the college entrance exam, in the age of the AI mid-level ninja.",
+          "views": "176 views · 15%"
+        },
         "inhwaweon": {
           "title": "Notes from a Talking Potato Ph.D.: Four Nights and Five Days at LG Inhwaweon",
           "subtitle": "What a career-hire onboarding program left behind — the place and the people more than the lectures.",
-          "views": "142 views · 19%"
+          "views": "146 views · 13%"
         },
         "unitFormula": {
           "title": "A Formula With Mismatched Units",
           "subtitle": "For the world's best minds who would rather stay in Seoul.",
-          "views": "51 views · 6%"
+          "views": "31 views · 2%"
         },
         "yearReview": {
           "title": "2025 in Review, and Plans for 2026",
           "subtitle": "A year of career doubt and a job search, and what I decided to do next.",
-          "views": "18 views · 2%"
-        },
-        "controlPlane": {
-          "title": "In Multi-Agent Systems, the Center Is the Control Plane, Not the Runtime",
-          "subtitle": "Driving Claude Code, Gemini CLI, and Codex from one base built on opencode and get-shit-done.",
-          "views": "17 views · 2%"
+          "views": "28 views · 2%"
         }
       },
       "note": "The essays themselves are Korean only. If you would like to read them in English, just turn on your browser's translate feature."
