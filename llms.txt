@@ -11,7 +11,7 @@ All essays are written in Korean; titles are given as published.
 
 - Name: 양세종 / Sejong Yang. Online handle: `kingsj0405` (GitHub, X, Threads, Instagram).
 - Role: AI Scientist, LG AI Research, EXAONE Lab, Seoul (Mar 2026 – present). Before that, AI Scientist Intern in the same lab (Nov 2025 – Feb 2026), contributing to EXAONE 4.5.
-- Current work: multimodality for the next EXAONE models — video and document understanding, coding agents — spanning data, post-training, and evaluation. Core contributor to K-EXAONE 2.0 and EXAONE 4.5.
+- Current work: video and document understanding, post-training and reproducible evaluation of long-horizon coding agents. Core contributor to K-EXAONE 2.0 and EXAONE 4.5.
 - Education: Ph.D. in Computer Science, Yonsei University (Sep 2019 – Feb 2026), advisor Prof. Seon Joo Kim, CVLab/CIPLAB. Dissertation: "Multi-Prior Alignment for Efficient Generative Vision Tasks". B.Eng. in Computer Science, Yonsei University (2014 – 2019).
 - Research interests: generative vision (VAE, GAN, normalizing flows, diffusion models), face and talking-head modeling, 3D (3DMM, NeRF), multimodal representation (visual-audio, visual-text), and agentic coding systems.
 - Earlier experience: Adobe Research intern (Summer 2023, talking-head generation), NAVER AI Rush (2020), Kakao (2016), CTO of Blammedia (2019), exchange semester at Uppsala University (2018).
@@ -19,9 +19,9 @@ All essays are written in Korean; titles are given as published.
 
 ## Main site — yangspace.co.kr (GitHub Pages)
 
-- [Home](https://yangspace.co.kr/): profile, timeline, selected publications, and a spotlight of the most-read essays with view counts. English and Korean (toggle on page).
+- [Home](https://yangspace.co.kr/): profile, timeline, selected research and open-source projects, essays on agents and research, and a dated ranking of popular posts. English and Korean (toggle on page).
 - [Publications](https://yangspace.co.kr/pubs): full publication list with venues and paper/code links.
-- [Projects](https://yangspace.co.kr/projects): research and engineering projects, 2018 – present.
+- [Projects](https://yangspace.co.kr/projects): open-source tools, research, and engineering projects, including ClaudeCODEXaone and Kiriko.
 - [Games and toys](https://yangspace.co.kr/games/): small browser games built for fun (2048, Sokoban, Minesweeper, Pixel Dungeon, Agentling: Last Vote).
 - [Reader's wall](https://yangspace.co.kr/letter-talk/): a login-free guestbook for readers of the essay letter (Korean).
 - [Map projections explorer](https://yangspace.co.kr/maps/): interactive comparison of Mercator and Equal Earth projections.
@@ -29,20 +29,23 @@ All essays are written in Korean; titles are given as published.
 
 ## Selected publications
 
-- Kiriko: Compiling Shell Scripts for Policy-Constrained Execution — CGO 2027 (to appear). Kiung Jung, Jisoo Jang, Yongju Lee, Sejong Yang, Won Woo Ro, Dokyung Song, Yongjun Park. [code](https://github.com/QuqqU/Kiriko)
-- Online Open-Vocabulary 3D Segmentation by Separating Recognition from Association — NeurIPS 2026 Workshop (VLM4RWD & ESR). Jaehun Bang, Junhee Lee, Sungjune Park, Sejong Yang, Kyungdon Joo.
+- Kiriko: Compiling Shell Scripts for Policy-Constrained Execution — CGO 2027 (to appear). Kiung Jung, Jisoo Jang, Yongju Lee, Sejong Yang, Won Woo Ro, Dokyung Song, Yongjun Park. [code](https://github.com/kiungjung/Kiriko)
+- Online Open-Vocabulary 3D Segmentation by Separating Recognition from Association — NeurIPS 2026 Workshops (VLM4RWD & ESR). Jaehun Bang, Junhee Lee, Sungjune Park, Sejong Yang, Kyungdon Joo. [VLM4RWD](https://openreview.net/forum?id=6cPwbEQejO) [ESR](https://neurips.cc/virtual/2026/174789)
 - K-EXAONE 2.0 Technical Report — arXiv 2026.08, LG AI Research (Sejong Yang, core contributor). [arXiv:2608.04505](https://arxiv.org/abs/2608.04505)
 - EXAONE 4.5 Technical Report — arXiv 2026.04, LG AI Research (Sejong Yang, core contributor). [arXiv:2604.08644](https://arxiv.org/abs/2604.08644)
-- K-EXAONE Technical Report — arXiv 2026.01, LG AI Research (Sejong Yang, contributor).
-- IF-MDM: Implicit Face Motion Diffusion Model for High-Fidelity Realtime Talking Head Generation — arXiv 2024.12. Sejong Yang, Yang Zhou, Seoung Wug Oh, Seon Joo Kim. [arXiv:2412.04000](https://arxiv.org/abs/2412.04000)
+- K-EXAONE Technical Report — arXiv 2026.01, LG AI Research (Sejong Yang, contributor). [arXiv:2601.01739](https://arxiv.org/abs/2601.01739)
+- Visual Fidelity vs. Robustness: Trade-Off Analysis of Image Adversarial Watermark Mitigated by SSIM Loss. ICLR 2025 Workshop on GenAI Watermarking. Jiwoo Choi, Jinwoo Kim, Sejong Yang, Seon Joo Kim. [paper](https://openreview.net/forum?id=MS7QPrBngC)
+- IF-MDM: Implicit Face Motion Diffusion Model for High-Fidelity Realtime Talking Head Generation — arXiv 2024.12. Sejong Yang, Seoung Wug Oh, Yang Zhou, Seon Joo Kim. [arXiv:2412.04000](https://arxiv.org/abs/2412.04000)
 - Dense Interspecies Face Embedding — NeurIPS 2022. Sejong Yang, Subin Jeon, Seonghyeon Nam, Seon Joo Kim.
 - SRFlow-DA: Super-Resolution Using Normalizing Flow with Deep Convolutional Block — CVPR Workshop 2021. Younghyun Jo, Sejong Yang, Seon Joo Kim.
 - Investigating Loss Functions for Extreme Super-Resolution — CVPR Workshop 2020. Younghyun Jo, Sejong Yang, Seon Joo Kim.
 
 ## Essays — blog.yangspace.co.kr (Korean)
 
-The blog is where he publishes essays on AI, markets, education, and craft. Most-read first is not ordered here; recent and representative pieces:
+The blog is where he publishes essays on AI, markets, education, and craft. Selected essays:
 
+- [채점할 수 없는 문제는 문제가 아니다](https://blog.yangspace.co.kr/c1bd3a52-620c-4f18-b25f-cecbac5bb6e0): what building a grader teaches about training terminal agents.
+- [따라잡은 다음 #3: 프론티어 시스템, 팔로잉 시스템](https://blog.yangspace.co.kr/f5c1b108-ff2b-4645-8a05-4a3aa6a0edb9): how a research organization changes after catching up.
 - [대학이 아니라 소학](https://blog.yangspace.co.kr/41aa7851-e747-8158-8d7a-f633b6414afb): on the college entrance exam, and why the older, smaller school of 《소학》 may matter more than the race for credentials in the age of AI.
 - [빅 보스가 떠난 GPU 왕좌의 게임: 젠슨 황 이후, 다시 칩 전쟁의 시대가 온다](https://blog.yangspace.co.kr/419a7851-e747-8187-bd5e-db1a238d383c): what Jensen Huang's exit exposes about chips that can only be detected after the fact, export controls, and the FFT that made the nuclear test ban treaty work.
 - [돌은 다시 굴러떨어지고, 물은 계속 흐른다](https://blog.yangspace.co.kr/3c7a7851-e747-8033-8bea-cd52793b8799): Camus, Attack on Titan and the 《도덕경》 on pushing the stone as a way of life.
@@ -62,12 +65,12 @@ The blog is where he publishes essays on AI, markets, education, and craft. Most
 ## Essay letter (newsletter)
 
 - [세종양의 에세이 레터](https://maily.so/bismute): an irregular essay letter; each issue pairs a long essay with a recommendation and a book. Archive of every issue lives there.
-- [Subscribe (Google Form)](https://docs.google.com/forms/d/e/1FAIpQLSeFc1h3N6axlQcsH6BmqnnutYl3xvmGrXVv7cr8lnVd5H6tZA/viewform)
+- [Newsletter archive and subscription](https://maily.so/bismute)
 
 ## Elsewhere
 
 - [GitHub @kingsj0405](https://github.com/kingsj0405)
-- [ClaudeCODEXaone](https://github.com/kingsj0405/ClaudeCODEXaone): open-source tooling for Claude Code + Codex + an EXAONE plugin.
+- [ClaudeCODEXaone](https://github.com/kingsj0405/ClaudeCODEXaone): Claude Code plugins for comparing independent design reviews from Codex and K-EXAONE, and writing Korean reports.
 - [LinkedIn](https://www.linkedin.com/in/sejong-yang-242696116/)
 - [Google Scholar](https://scholar.google.com/citations?user=qnIiorsAAAAJ)
 - [X @kingsj0405_twit](https://x.com/kingsj0405_twit)
