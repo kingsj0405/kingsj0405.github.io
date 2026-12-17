@@ -18,10 +18,10 @@
     "meta": {
       "title": "Sejong Yang",
       "ogTitle": "Sejong Yang's Homepage (YangSpace)",
-      "description": "Sejong Yang is an AI Scientist working on multimodal foundation models and a long-horizon coding agent."
+      "description": "Sejong Yang, AI Scientist at LG AI Research. Research on multimodal models and coding agents, open-source projects, and essays."
     },
     "hero": {
-      "subtitle": "AI Scientist working on Multimodal Foundation Models and Long-Horizon Coding Agent",
+      "subtitle": "Multimodal foundation models and long-horizon coding agents",
       "showEmail": "Show Email",
       "hideEmail": "Hide Email"
     },
@@ -30,7 +30,7 @@
       "title": "Best-Sellers! And Yes, Here Are the View Counts",
       "intro": "1,166 page views over the last month · as of Dec 3, 2026 · ordered by the Oopy console. The number beside each essay is its 1-month views and its share of all page views.",
       "cta": "Read more on the blog",
-      "newsletterCta": "Subscribe to Newsletter",
+      "newsletterCta": "Read past issues and subscribe on Maily",
       "entries": {
         "sohak": {
           "title": "Not the Great Learning but the Small Learning",
@@ -58,7 +58,7 @@
     "timeline": {
       "lgai_current": {
         "timespan": "2026.03<br>-<br>present",
-        "desc": "I am currently an AI Scientist at <a href=\"https://www.lgresearch.ai/\">LG AI Research</a> (EXAONE Lab), working on multimodal foundation models and a long-horizon coding agent. For EXAONE 5.0 and K-EXAONE 3, I work on video and document understanding, coding agents, and more, spanning data, post-training, and evaluation. I was a Core Contributor to <a href=\"https://arxiv.org/abs/2608.04505\">K-EXAONE 2.0</a> and <a href=\"https://arxiv.org/abs/2604.08644\">EXAONE 4.5</a>."
+        "desc": "I’m an AI Scientist in the EXAONE Lab at <a href=\"https://www.lgresearch.ai/\">LG AI Research</a>. I work on video and document understanding in multimodal models. I also build training data and tools for post-training and evaluating coding agents, with a focus on whether they can finish long tasks reliably across repeated runs. I was a Core Contributor to <a href=\"https://arxiv.org/abs/2608.04505\">K-EXAONE 2.0</a> and <a href=\"https://arxiv.org/abs/2604.08644\">EXAONE 4.5</a>."
       },
       "yonsei_phd": {
         "desc": "I received my Ph.D. in Computer Science from <a href=\"https://www.yonsei.ac.kr/en_sc/index.do\">Yonsei University</a> (Sep 2019 – Feb 2026), supervised by Prof. <a href=\"https://sites.google.com/site/seonjookim/\">Seon Joo Kim</a>. Thesis: <a href=\"https://drive.google.com/file/d/1I7QxHE5qz2zAHguJrCT3-z7Buz-w1IUN/view\"><em>Multi-Prior Alignment for Efficient Generative Vision Tasks</em></a>. My research focused on face modeling with generative models (VAE, GAN, Normalizing Flows, Diffusion Models), 3D models (3DMM, Neural Renderer, NeRF), and multi-modal representation (visual-audio, visual-text)."
@@ -119,10 +119,13 @@
         "links": "[<a href=\"https://arxiv.org/abs/2608.04505\">paper</a>]"
       },
       "kiriko": {
-        "links": "[<a href=\"https://github.com/QuqqU/Kiriko\">code</a>]"
+        "links": "[<a href=\"https://github.com/kiungjung/Kiriko\">code</a>]"
       },
       "onlinesam3d": {
-        "links": "[<a href=\"https://openreview.net/forum?id=6cPwbEQejO\">workshop paper</a>]"
+        "links": "[<a href=\"https://openreview.net/forum?id=6cPwbEQejO\">VLM4RWD</a>] [<a href=\"https://neurips.cc/virtual/2026/174789\">ESR</a>]"
+      },
+      "watermark": {
+        "links": "[<a href=\"https://openreview.net/forum?id=MS7QPrBngC\">paper</a>]"
       }
     },
     "misc": {
@@ -143,17 +146,38 @@
       "petCta": "Meet the pet",
       "sheepRoyalPortrait": "Royal portrait",
       "sheepRoyalStickers": "Nine everyday moments, from invention to clocking out"
+    },
+    "writing": {
+      "kicker": "Selected writing in Korean",
+      "title": "On coding agents and research",
+      "popular": "Most-read essays and page views",
+      "grading": {
+        "tag": "Evaluation",
+        "title": "If You Can’t Grade It, Is It a Problem?",
+        "desc": "Three lessons from training terminal agents, starting with the grader."
+      },
+      "wake": {
+        "tag": "Agents",
+        "title": "When One Agent Wakes Another",
+        "desc": "What does it cost an agent to keep checking whether anything has changed?"
+      },
+      "frontier": {
+        "tag": "Research",
+        "title": "After Catching Up #3: Frontier Systems and Follower Systems",
+        "desc": "How should a research lab change once it reaches the frontier?"
+      }
     }
   },
   "projects": {
     "meta": {
       "title": "Projects | Sejong Yang",
       "ogTitle": "Projects | Sejong Yang",
-      "description": "Research and engineering projects by Sejong Yang."
+      "description": "Sejong Yang’s projects in coding agents, shell compilation, 3D vision, and generative models."
     },
     "sections": {
       "research": "Research Projects",
-      "engineering": "Engineering Projects"
+      "engineering": "Engineering Projects",
+      "recent": "Recent projects"
     },
     "research": {
       "diff": {
@@ -200,6 +224,23 @@
       },
       "jinglebell": {
         "desc": "<p>Glove-hand recognition with OpenCV<br>Jingle Bell plays when the hands are placed over each bell on the screen</p>"
+      }
+    },
+    "recent": {
+      "claude": {
+        "label": "2026 · Personal open source",
+        "desc": "I built this set of Claude Code plugins to ask Codex and K-EXAONE to review the same design independently, then have Claude compare their answers. It also includes a tool I use to turn English drafts into Korean reports.",
+        "links": "[<a href=\"https://github.com/kingsj0405/ClaudeCODEXaone\">GitHub · setup and examples</a>]"
+      },
+      "kiriko": {
+        "label": "2026 · Collaborative research · CGO 2027, to appear",
+        "desc": "Kiriko compiles POSIX shell scripts to native code through MLIR and LLVM. The public artifact includes the environment and scripts to reproduce the paper’s tables and figures.",
+        "links": "[<a href=\"https://github.com/kiungjung/Kiriko\">Code and reproduction guide</a>]"
+      },
+      "online": {
+        "label": "NeurIPS 2026 Workshops · VLM4RWD & ESR",
+        "desc": "How can a moving camera keep track of the same object? We separate recognizing objects in each frame from matching them across views in 3D.",
+        "links": "[<a href=\"https://openreview.net/forum?id=6cPwbEQejO\">VLM4RWD</a>] [<a href=\"https://neurips.cc/virtual/2026/174789\">ESR</a>]"
       }
     }
   },
@@ -272,10 +313,13 @@
         "links": "[<a href=\"https://openaccess.thecvf.com/content_CVPRW_2020/papers/w31/Jo_Investigating_Loss_Functions_for_Extreme_Super-Resolution_CVPRW_2020_paper.pdf\">paper</a>] [<a href=\"https://github.com/kingsj0405/ciplab-NTIRE-2020\">code</a>]"
       },
       "kiriko": {
-        "links": "[<a href=\"https://github.com/QuqqU/Kiriko\">code</a>]"
+        "links": "[<a href=\"https://github.com/kiungjung/Kiriko\">code</a>]"
       },
       "onlinesam3d": {
-        "links": "[<a href=\"https://openreview.net/forum?id=6cPwbEQejO\">workshop paper</a>]"
+        "links": "[<a href=\"https://openreview.net/forum?id=6cPwbEQejO\">VLM4RWD</a>] [<a href=\"https://neurips.cc/virtual/2026/174789\">ESR</a>]"
+      },
+      "watermark": {
+        "links": "[<a href=\"https://openreview.net/forum?id=MS7QPrBngC\">paper</a>]"
       }
     }
   }

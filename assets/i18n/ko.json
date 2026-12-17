@@ -18,7 +18,7 @@
     "meta": {
       "title": "양세종",
       "ogTitle": "양세종 홈페이지 (YangSpace)",
-      "description": "멀티모달 파운데이션 모델과 장기 코딩 에이전트를 연구하는 AI Scientist 양세종의 홈페이지."
+      "description": "LG AI연구원 AI Scientist 양세종의 멀티모달 모델과 코딩 에이전트 연구, 오픈소스 프로젝트, 에세이."
     },
     "hero": {
       "subtitle": "멀티모달 파운데이션 모델과 장기 코딩 에이전트를 연구합니다",
@@ -30,7 +30,7 @@
       "title": "많이 팔린 글! 조회수도 함께 보여드립니다",
       "intro": "최근 1개월 1,166 PV · 2026.12.03 기준 · 우피 콘솔 조회수 순. 카드 옆 숫자는 이 글의 1개월 조회수와 전체 페이지뷰 대비 비중입니다.",
       "cta": "블로그에서 더 읽기",
-      "newsletterCta": "📩 뉴스레터 구독",
+      "newsletterCta": "메일리에서 지난 호 보기 · 구독",
       "entries": {
         "sohak": {
           "title": "대학이 아니라 소학",
@@ -58,7 +58,7 @@
     "timeline": {
       "lgai_current": {
         "timespan": "2026.03<br>-<br>현재",
-        "desc": "<a href=\"https://www.lgresearch.ai/\">LG AI Research</a> EXAONE Lab에서 AI Scientist로 일하며, 멀티모달 파운데이션 모델과 장기 코딩 에이전트를 연구합니다. EXAONE 5.0과 K-EXAONE 3에서 Video·Document Understanding과 Coding Agent 등을 맡아 데이터·후속 학습·평가를 함께 연구합니다. <a href=\"https://arxiv.org/abs/2608.04505\">K-EXAONE 2.0</a>과 <a href=\"https://arxiv.org/abs/2604.08644\">EXAONE 4.5</a>에는 Core Contributor로 참여했습니다."
+        "desc": "<a href=\"https://www.lgresearch.ai/\">LG AI Research</a> EXAONE Lab의 AI Scientist입니다. 비디오와 문서를 이해하는 멀티모달 모델을 연구합니다. 코딩 에이전트가 긴 작업을 끝까지 해내는지 확인하기 위해 학습 데이터를 만들고, 후속 학습과 반복 평가에 필요한 도구를 개발합니다. <a href=\"https://arxiv.org/abs/2608.04505\">K-EXAONE 2.0</a>과 <a href=\"https://arxiv.org/abs/2604.08644\">EXAONE 4.5</a>에 Core Contributor로 참여했습니다."
       },
       "yonsei_phd": {
         "desc": "<a href=\"https://www.yonsei.ac.kr/en_sc/index.do\">연세대학교</a>에서 컴퓨터과학 박사 학위를 취득했습니다 (2019.09 – 2026.02). <a href=\"https://sites.google.com/site/seonjookim/\">김선주 교수님</a> 지도 아래 <a href=\"https://drive.google.com/file/d/1I7QxHE5qz2zAHguJrCT3-z7Buz-w1IUN/view\"><em>Multi-Prior Alignment for Efficient Generative Vision Tasks</em></a>를 주제로 졸업 논문을 완성했습니다. 박사과정 동안 생성모델(VAE, GAN, Normalizing Flow, Diffusion)을 활용한 얼굴 모델링, 3D 모델(3DMM, Neural Renderer, NeRF), 그리고 시각-오디오 및 시각-텍스트 기반 멀티모달 표현 학습을 중심으로 연구했습니다."
@@ -119,10 +119,13 @@
         "links": "[<a href=\"https://arxiv.org/abs/2608.04505\">논문</a>]"
       },
       "kiriko": {
-        "links": "[<a href=\"https://github.com/QuqqU/Kiriko\">코드</a>]"
+        "links": "[<a href=\"https://github.com/kiungjung/Kiriko\">코드</a>]"
       },
       "onlinesam3d": {
-        "links": "[<a href=\"https://openreview.net/forum?id=6cPwbEQejO\">워크샵 논문</a>]"
+        "links": "[<a href=\"https://openreview.net/forum?id=6cPwbEQejO\">VLM4RWD</a>] [<a href=\"https://neurips.cc/virtual/2026/174789\">ESR</a>]"
+      },
+      "watermark": {
+        "links": "[<a href=\"https://openreview.net/forum?id=MS7QPrBngC\">논문</a>]"
       }
     },
     "misc": {
@@ -143,17 +146,38 @@
       "petCta": "펫 만나기",
       "sheepRoyalPortrait": "어진",
       "sheepRoyalStickers": "창제부터 퇴근까지, 일상 아홉 장면"
+    },
+    "writing": {
+      "kicker": "연구 노트",
+      "title": "코딩 에이전트와 연구에 관한 글",
+      "popular": "인기 글과 조회수 보기",
+      "grading": {
+        "tag": "평가",
+        "title": "채점할 수 없는 문제는 문제가 아니다",
+        "desc": "터미널 에이전트의 실행 환경보다 채점기를 먼저 만들어야 했던 이유."
+      },
+      "wake": {
+        "tag": "에이전트",
+        "title": "에이전트가 에이전트를 깨울 때",
+        "desc": "변화가 있는지 끊임없이 확인하는 비용과 다른 에이전트를 깨우는 방식."
+      },
+      "frontier": {
+        "tag": "연구 조직",
+        "title": "따라잡은 다음 #3: 프론티어 시스템, 팔로잉 시스템",
+        "desc": "앞선 조직을 따라잡은 다음에는 연구소의 일하는 방식이 어떻게 달라져야 할까?"
+      }
     }
   },
   "projects": {
     "meta": {
       "title": "프로젝트 | 양세종",
       "ogTitle": "프로젝트 | 양세종",
-      "description": "양세종의 연구 및 엔지니어링 프로젝트."
+      "description": "양세종의 코딩 에이전트 도구, 셸 스크립트 컴파일러, 3D 비전 및 생성 모델 프로젝트."
     },
     "sections": {
       "research": "연구 프로젝트",
-      "engineering": "엔지니어링 프로젝트"
+      "engineering": "엔지니어링 프로젝트",
+      "recent": "최근 프로젝트"
     },
     "research": {
       "diff": {
@@ -200,6 +224,23 @@
       },
       "jinglebell": {
         "desc": "<p>OpenCV 기반 장갑 손 인식<br>화면의 각 종 위치에 손이 올라가면 징글벨이 연주되는 AR 프로젝트</p>"
+      }
+    },
+    "recent": {
+      "claude": {
+        "label": "2026 · 개인 오픈소스",
+        "desc": "Claude Code 안에서 같은 설계안을 Codex와 K-EXAONE에 각각 묻고, 두 답변을 Claude로 종합합니다. 제가 글을 쓸 때 쓰는 한국어 보고서 작성 도구도 함께 공개했습니다.",
+        "links": "[<a href=\"https://github.com/kingsj0405/ClaudeCODEXaone\">GitHub · 설치 및 사용법</a>]"
+      },
+      "kiriko": {
+        "label": "2026 · 공동 연구 · CGO 2027 게재 예정",
+        "desc": "POSIX 셸 스크립트를 MLIR과 LLVM을 거쳐 네이티브 코드로 컴파일합니다. 공개 저장소에는 논문의 표와 그래프를 재현하는 실험 환경과 실행 방법을 담았습니다.",
+        "links": "[<a href=\"https://github.com/kiungjung/Kiriko\">코드와 재현 방법</a>]"
+      },
+      "online": {
+        "label": "NeurIPS 2026 Workshops · VLM4RWD & ESR",
+        "desc": "카메라가 움직여도 같은 물체를 어떻게 계속 알아볼 수 있을까요? 각 프레임의 물체를 인식하는 일과 서로 다른 시점에 보인 물체를 3D 공간에서 연결하는 일을 분리했습니다.",
+        "links": "[<a href=\"https://openreview.net/forum?id=6cPwbEQejO\">VLM4RWD</a>] [<a href=\"https://neurips.cc/virtual/2026/174789\">ESR</a>]"
       }
     }
   },
@@ -272,10 +313,13 @@
         "links": "[<a href=\"https://openaccess.thecvf.com/content_CVPRW_2020/papers/w31/Jo_Investigating_Loss_Functions_for_Extreme_Super-Resolution_CVPRW_2020_paper.pdf\">논문</a>] [<a href=\"https://github.com/kingsj0405/ciplab-NTIRE-2020\">코드</a>]"
       },
       "kiriko": {
-        "links": "[<a href=\"https://github.com/QuqqU/Kiriko\">코드</a>]"
+        "links": "[<a href=\"https://github.com/kiungjung/Kiriko\">코드</a>]"
       },
       "onlinesam3d": {
-        "links": "[<a href=\"https://openreview.net/forum?id=6cPwbEQejO\">워크샵 논문</a>]"
+        "links": "[<a href=\"https://openreview.net/forum?id=6cPwbEQejO\">VLM4RWD</a>] [<a href=\"https://neurips.cc/virtual/2026/174789\">ESR</a>]"
+      },
+      "watermark": {
+        "links": "[<a href=\"https://openreview.net/forum?id=MS7QPrBngC\">논문</a>]"
       }
     }
   }
