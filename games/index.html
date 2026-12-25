@@ -34,93 +34,36 @@
     <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png">
     <link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png">
     <title>Games &amp; Lab | Sejong Yang</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap">
     <script>
-      (function(){try{var p=new URLSearchParams(location.search).get("lang"),s=localStorage.getItem("preferred-language"),l=(p==="ko"||p==="en")?p:((s==="ko"||s==="en")?s:((navigator.language||"").toLowerCase().indexOf("ko")===0?"ko":"en"));if(l!=="en"){document.documentElement.setAttribute("data-i18n-pending","");setTimeout(function(){document.documentElement.removeAttribute("data-i18n-pending");},450);}}catch(e){}})();
+      (function(){try{var t=localStorage.getItem("preferred-theme");if(t==="dark"){document.documentElement.setAttribute("data-theme","dark");}var p=new URLSearchParams(location.search).get("lang"),s=localStorage.getItem("preferred-language"),l=(p==="ko"||p==="en")?p:((s==="ko"||s==="en")?s:((navigator.language||"").toLowerCase().indexOf("ko")===0?"ko":"en"));if(l!=="en"){document.documentElement.setAttribute("data-i18n-pending","");setTimeout(function(){document.documentElement.removeAttribute("data-i18n-pending");},450);}}catch(e){}})();
     </script>
-    <link rel="stylesheet" type="text/css" href="/style.css?v=20261225">
-    <style>
-        .games-intro {
-            margin: 18px 0 8px;
-            color: #5e564a;
-            font-size: 0.98rem;
-            line-height: 1.7;
-        }
-        .games-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fill, minmax(210px, 1fr));
-            gap: 16px;
-            margin-top: 18px;
-        }
-        .game-tile {
-            display: flex;
-            flex-direction: column;
-            text-decoration: none;
-            border: 1px solid #ddd3c3;
-            border-radius: 18px;
-            background: #fbf8f1;
-            overflow: hidden;
-            transition: transform 0.12s ease, box-shadow 0.12s ease, border-color 0.12s ease;
-        }
-        .game-tile:hover {
-            transform: translateY(-3px);
-            box-shadow: 0 12px 26px rgba(82, 69, 52, 0.16);
-            border-color: #c9bca6;
-        }
-        .game-thumb {
-            height: 96px;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            font-size: 44px;
-            color: #fff8ef;
-            letter-spacing: 0.04em;
-        }
-        .game-meta { padding: 14px 16px 16px; }
-        .game-name { font-size: 1.05rem; font-weight: 600; color: #26221c; margin: 0 0 4px; }
-        .game-desc { font-size: 0.86rem; color: #6a6258; margin: 0; line-height: 1.5; }
-        .game-flag {
-            display: inline-block;
-            margin-top: 10px;
-            font-size: 0.72rem;
-            letter-spacing: 0.08em;
-            text-transform: uppercase;
-            color: #58744f;
-            font-weight: 700;
-        }
-        .games-note {
-            margin-top: 28px;
-            padding: 16px 18px;
-            border-radius: 16px;
-            background: #f3eee4;
-            border: 1px solid #ddd3c3;
-            font-size: 0.9rem;
-            color: #5e564a;
-            line-height: 1.65;
-        }
-        .games-note code {
-            background: #efe7d7;
-            border: 1px solid #ddd3c3;
-            border-radius: 5px;
-            padding: 1px 6px;
-            font-size: 0.85em;
-        }
-    </style>
-    <script src="/assets/js/i18n.js?v=20261225" defer></script>
+    <link rel="stylesheet" type="text/css" href="/style.css?v=20261225-mono">
+    <script src="/assets/js/i18n.js?v=20261225-mono" defer></script>
 </head>
 
 <body data-page="games">
-    <div class="topnav">
-        <a href="/" data-i18n="common.nav.home" data-localized-link="true">Home</a>
-        <a href="/pubs" data-i18n="common.nav.publications" data-localized-link="true">Publications</a>
-        <a href="/projects" data-i18n="common.nav.projects" data-localized-link="true">Projects</a>
-        <a class="active" href="/games/" title="Games &amp; Lab" data-i18n="common.nav.games" data-localized-link="true">Games &amp; Lab</a>
-        <a href="https://blog.yangspace.co.kr/" title="Blog" data-i18n="common.nav.blog">Blog</a>
-        <div class="lang-switcher" aria-label="Language switcher">
-            <button type="button" data-lang-switch="ko">KO</button>
-            <span>|</span>
-            <button type="button" data-lang-switch="en">EN</button>
+    <nav class="topnav" aria-label="Primary navigation">
+        <div class="topnav-inner">
+            <div class="topnav-links">
+                <a href="/" data-i18n="common.nav.home" data-localized-link="true">Home</a>
+                <a href="/pubs" data-i18n="common.nav.publications" data-localized-link="true">Publications</a>
+                <a href="/projects" data-i18n="common.nav.projects" data-localized-link="true">Projects</a>
+                <a class="active" href="/games/" title="Games &amp; Lab" data-i18n="common.nav.games" data-localized-link="true">Games &amp; Lab</a>
+                <a href="https://blog.yangspace.co.kr/" title="Blog" data-i18n="common.nav.blog">Blog</a>
+            </div>
+            <div class="topnav-controls">
+                <div class="lang-switcher" aria-label="Language switcher">
+                    <button type="button" data-lang-switch="ko">KO</button>
+                    <span>/</span>
+                    <button type="button" data-lang-switch="en">EN</button>
+                </div>
+                <button type="button" class="theme-toggle" data-theme-toggle aria-label="Toggle color theme">DARK</button>
+            </div>
         </div>
-    </div>
+    </nav>
 
     <div class="container">
         <div class="ctitle" data-i18n="games.sections.games">Agent-Ready Browser Games</div>
@@ -133,7 +76,7 @@
 
         <div class="games-grid">
             <a class="game-tile" href="/games/agentling/last-vote/index.html">
-                <div class="game-thumb" style="background:#11110f;color:#d8ff3e;font-family:Georgia,serif;">LV</div>
+                <div class="game-thumb">LV</div>
                 <div class="game-meta">
                     <p class="game-name" data-i18n="games.tiles.lastVote.name">Agentling: Last Vote</p>
                     <p class="game-desc" data-i18n="games.tiles.lastVote.desc">Teach one rule to your character, then watch alliances, suspicion, and the final exile vote unfold.</p>
@@ -142,7 +85,7 @@
             </a>
 
             <a class="game-tile" href="/games/2048/">
-                <div class="game-thumb" style="background:#3a4641;">2048</div>
+                <div class="game-thumb">2048</div>
                 <div class="game-meta">
                     <p class="game-name" data-i18n="games.tiles.g2048.name">2048</p>
                     <p class="game-desc" data-i18n="games.tiles.g2048.desc">Slide &amp; merge tiles to 2048. Four actions, fully deterministic.</p>
@@ -151,7 +94,7 @@
             </a>
 
             <a class="game-tile" href="/games/sokoban/">
-                <div class="game-thumb" style="background:#3a443e;">📦</div>
+                <div class="game-thumb">SKB</div>
                 <div class="game-meta">
                     <p class="game-name" data-i18n="games.tiles.sokoban.name">Sokoban</p>
                     <p class="game-desc" data-i18n="games.tiles.sokoban.desc">Push every box onto a target. Spatial planning, undo supported.</p>
@@ -160,7 +103,7 @@
             </a>
 
             <a class="game-tile" href="/games/minesweeper/">
-                <div class="game-thumb" style="background:#2b332f;">💣</div>
+                <div class="game-thumb">9×9</div>
                 <div class="game-meta">
                     <p class="game-name" data-i18n="games.tiles.minesweeper.name">Minesweeper</p>
                     <p class="game-desc" data-i18n="games.tiles.minesweeper.desc">Reveal &amp; flag a 9×9 board. First click always safe; logical deduction.</p>
@@ -169,7 +112,7 @@
             </a>
 
             <a class="game-tile" href="/games/pixel_dungeon/">
-                <div class="game-thumb" style="background:#28302b;">⚔️</div>
+                <div class="game-thumb">DGN</div>
                 <div class="game-meta">
                     <p class="game-name" data-i18n="games.tiles.dungeon.name">Mini Dungeon</p>
                     <p class="game-desc" data-i18n="games.tiles.dungeon.desc">A tiny turn-based roguelike (Pixel Dungeon inspired): explore, fight, descend.</p>
@@ -178,7 +121,7 @@
             </a>
 
             <a class="game-tile" href="/unciv/">
-                <div class="game-thumb" style="background:#2c3a44;">🏛️</div>
+                <div class="game-thumb">CIV</div>
                 <div class="game-meta">
                     <p class="game-name" data-i18n="games.tiles.unciv.name">Unciv</p>
                     <p class="game-desc" data-i18n="games.tiles.unciv.desc">Open-source Civ V remake, ported to the browser (TeaVM). The heavyweight track.</p>
@@ -187,7 +130,7 @@
             </a>
 
             <a class="game-tile" href="/tridichess/">
-                <div class="game-thumb" style="background:#3a2c44;">♟️</div>
+                <div class="game-thumb">3D</div>
                 <div class="game-meta">
                     <p class="game-name" data-i18n="games.tiles.tridichess.name">Tridichess</p>
                     <p class="game-desc" data-i18n="games.tiles.tridichess.desc">Star Trek 3D chess with an AI opponent, tutorial, and Korean rulebook.</p>
@@ -208,7 +151,7 @@
 
         <div class="games-grid">
             <a class="game-tile" href="/maps/">
-                <div class="game-thumb" style="background:#233d4d;">🗺️</div>
+                <div class="game-thumb game-thumb-light">MAP</div>
                 <div class="game-meta">
                     <p class="game-name" data-i18n="games.tiles.maps.name">Map Lab</p>
                     <p class="game-desc" data-i18n="games.tiles.maps.desc">Compare Mercator and Equal Earth projections side by side with synchronized zoom and local distortion readout.</p>
@@ -217,7 +160,7 @@
             </a>
 
             <a class="game-tile" href="/pets/samjong/" data-localized-link="true">
-                <div class="game-thumb" style="background:linear-gradient(145deg,#1f2d26,#2d4438);">🐑</div>
+                <div class="game-thumb">01</div>
                 <div class="game-meta">
                     <p class="game-name" data-i18n="games.tiles.samjong.name">Samjong (Codex Pet)</p>
                     <p class="game-desc" data-i18n="games.tiles.samjong.desc">A curious woolly research lamb wearing three brass bells — preview live sprite states and install in Codex.</p>
@@ -226,7 +169,7 @@
             </a>
 
             <a class="game-tile" href="/pets/sejongyang/" data-localized-link="true">
-                <div class="game-thumb" style="background:linear-gradient(145deg,#4b1718,#7a2721);">👑</div>
+                <div class="game-thumb game-thumb-light">02</div>
                 <div class="game-meta">
                     <p class="game-name" data-i18n="games.tiles.sejongyang.name">Sejongyang (Codex Pet)</p>
                     <p class="game-desc" data-i18n="games.tiles.sejongyang.desc">A cheerful white sheep in an ikseongwan and red royal robe, spun off from the Sheep Three Bell logo.</p>
@@ -235,7 +178,7 @@
             </a>
 
             <a class="game-tile" href="/letter-talk/">
-                <div class="game-thumb" style="background:#4a3b2c;">✉️</div>
+                <div class="game-thumb game-thumb-light">WALL</div>
                 <div class="game-meta">
                     <p class="game-name" data-i18n="games.tiles.letterTalk.name">Reader’s Wall</p>
                     <p class="game-desc" data-i18n="games.tiles.letterTalk.desc">Login-free Korean guestbook for readers of the Sejongyang essay letter.</p>

@@ -33,26 +33,36 @@
     <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png">
     <link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png">
     <title>Publications | Sejong Yang</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap">
     <script>
-      (function(){try{var p=new URLSearchParams(location.search).get("lang"),s=localStorage.getItem("preferred-language"),l=(p==="ko"||p==="en")?p:((s==="ko"||s==="en")?s:((navigator.language||"").toLowerCase().indexOf("ko")===0?"ko":"en"));if(l!=="en"){document.documentElement.setAttribute("data-i18n-pending","");setTimeout(function(){document.documentElement.removeAttribute("data-i18n-pending");},450);}}catch(e){}})();
+      (function(){try{var t=localStorage.getItem("preferred-theme");if(t==="dark"){document.documentElement.setAttribute("data-theme","dark");}var p=new URLSearchParams(location.search).get("lang"),s=localStorage.getItem("preferred-language"),l=(p==="ko"||p==="en")?p:((s==="ko"||s==="en")?s:((navigator.language||"").toLowerCase().indexOf("ko")===0?"ko":"en"));if(l!=="en"){document.documentElement.setAttribute("data-i18n-pending","");setTimeout(function(){document.documentElement.removeAttribute("data-i18n-pending");},450);}}catch(e){}})();
     </script>
-    <link rel="stylesheet" type="text/css" href="style.css?v=20261225">
-    <script src="/assets/js/i18n.js?v=20261225" defer></script>
+    <link rel="stylesheet" type="text/css" href="style.css?v=20261225-mono">
+    <script src="/assets/js/i18n.js?v=20261225-mono" defer></script>
 </head>
 
 <body data-page="pubs">
-    <div class="topnav">
-        <a href="/" data-i18n="common.nav.home" data-localized-link="true">Home</a>
-        <a class="active" href="/pubs" data-i18n="common.nav.publications" data-localized-link="true">Publications</a>
-        <a href="/projects" data-i18n="common.nav.projects" data-localized-link="true">Projects</a>
-        <a href="/games/" title="Games &amp; Lab" data-i18n="common.nav.games" data-localized-link="true">Games &amp; Lab</a>
-        <a href="https://blog.yangspace.co.kr/" title="Blog" data-i18n="common.nav.blog">Blog</a>
-        <div class="lang-switcher" aria-label="Language switcher">
-            <button type="button" data-lang-switch="ko">KO</button>
-            <span>|</span>
-            <button type="button" data-lang-switch="en">EN</button>
+    <nav class="topnav" aria-label="Primary navigation">
+        <div class="topnav-inner">
+            <div class="topnav-links">
+                <a href="/" data-i18n="common.nav.home" data-localized-link="true">Home</a>
+                <a class="active" href="/pubs" data-i18n="common.nav.publications" data-localized-link="true">Publications</a>
+                <a href="/projects" data-i18n="common.nav.projects" data-localized-link="true">Projects</a>
+                <a href="/games/" title="Games &amp; Lab" data-i18n="common.nav.games" data-localized-link="true">Games &amp; Lab</a>
+                <a href="https://blog.yangspace.co.kr/" title="Blog" data-i18n="common.nav.blog">Blog</a>
+            </div>
+            <div class="topnav-controls">
+                <div class="lang-switcher" aria-label="Language switcher">
+                    <button type="button" data-lang-switch="ko">KO</button>
+                    <span>/</span>
+                    <button type="button" data-lang-switch="en">EN</button>
+                </div>
+                <button type="button" class="theme-toggle" data-theme-toggle aria-label="Toggle color theme">DARK</button>
+            </div>
         </div>
-    </div>
+    </nav>
 
     <!-- <div style="background-color: #eee; padding-bottom: 8px; margin-top: 10px;"> -->
     <div class="container">
@@ -70,8 +80,9 @@
                 Dokyung Song, and
                 Yongjun Park.
             </div>
-            <div data-i18n-html="pubs.items.kiriko.links">
-                [<a href="https://github.com/kiungjung/Kiriko">code</a>]
+            <div class="pub-links-row">
+                <span data-i18n-html="pubs.items.kiriko.links">[<a href="https://github.com/kiungjung/Kiriko">code</a>]</span>
+                [<button type="button" class="bibtex-btn" data-bibtex="kiriko" aria-expanded="false">bibtex</button>]
             </div>
         </div>
 
@@ -85,8 +96,9 @@
                 Sejong Yang, and
                 Kyungdon Joo.
             </div>
-            <div data-i18n-html="pubs.items.onlinesam3d.links">
-                [<a href="https://openreview.net/forum?id=6cPwbEQejO">VLM4RWD</a>] [<a href="https://neurips.cc/virtual/2026/174789">ESR</a>]
+            <div class="pub-links-row">
+                <span data-i18n-html="pubs.items.onlinesam3d.links">[<a href="https://openreview.net/forum?id=6cPwbEQejO">VLM4RWD</a>] [<a href="https://neurips.cc/virtual/2026/174789">ESR</a>]</span>
+                [<button type="button" class="bibtex-btn" data-bibtex="onlinesam3d" aria-expanded="false">bibtex</button>]
             </div>
         </div>
 
@@ -96,8 +108,9 @@
             <div class="pub-authors">
                 LG AI Research (incl. Sejong Yang, <em>Core Contributor</em>).
             </div>
-            <div data-i18n-html="pubs.items.kexaone2.links">
-                [<a href="https://arxiv.org/abs/2608.04505">paper</a>]
+            <div class="pub-links-row">
+                <span data-i18n-html="pubs.items.kexaone2.links">[<a href="https://arxiv.org/abs/2608.04505">paper</a>]</span>
+                [<button type="button" class="bibtex-btn" data-bibtex="kexaone2" aria-expanded="false">bibtex</button>]
             </div>
         </div>
 
@@ -107,8 +120,9 @@
             <div class="pub-authors">
                 LG AI Research (incl. Sejong Yang, <em>Core Contributor</em>).
             </div>
-            <div data-i18n-html="pubs.items.exaone45.links">
-                [<a href="https://arxiv.org/abs/2604.08644">paper</a>]
+            <div class="pub-links-row">
+                <span data-i18n-html="pubs.items.exaone45.links">[<a href="https://arxiv.org/abs/2604.08644">paper</a>]</span>
+                [<button type="button" class="bibtex-btn" data-bibtex="exaone45" aria-expanded="false">bibtex</button>]
             </div>
         </div>
 
@@ -118,8 +132,9 @@
             <div class="pub-authors">
                 LG AI Research (incl. Sejong Yang, <em>Contributor</em>).
             </div>
-            <div data-i18n-html="pubs.items.kexaone.links">
-                [<a href="https://arxiv.org/abs/2601.01739">paper</a>]
+            <div class="pub-links-row">
+                <span data-i18n-html="pubs.items.kexaone.links">[<a href="https://arxiv.org/abs/2601.01739">paper</a>]</span>
+                [<button type="button" class="bibtex-btn" data-bibtex="kexaone" aria-expanded="false">bibtex</button>]
             </div>
         </div>
 
@@ -127,7 +142,10 @@
             <div class="pub-title">Visual Fidelity vs. Robustness: Trade-Off Analysis of Image Adversarial Watermark Mitigated by SSIM Loss</div>
             <div class="pub-venue">ICLR 2025 Workshop on GenAI Watermarking</div>
             <div class="pub-authors">Jiwoo Choi, Jinwoo Kim, Sejong Yang, and Seon Joo Kim.</div>
-            <div data-i18n-html="pubs.items.watermark.links">[<a href="https://openreview.net/forum?id=MS7QPrBngC">paper</a>]</div>
+            <div class="pub-links-row">
+                <span data-i18n-html="pubs.items.watermark.links">[<a href="https://openreview.net/forum?id=MS7QPrBngC">paper</a>]</span>
+                [<button type="button" class="bibtex-btn" data-bibtex="watermark" aria-expanded="false">bibtex</button>]
+            </div>
         </div>
 
         <div class="pub">
@@ -139,9 +157,9 @@
                 Yang Zhou, and
                 Seon Joo Kim.
             </div>
-            <div data-i18n-html="pubs.items.ifmdm.links">
-                [<a href="https://arxiv.org/abs/2412.04000">paper</a>]
-                [<a href="https://bit.ly/ifmdm_supplementary">supplementary for videos</a>]
+            <div class="pub-links-row">
+                <span data-i18n-html="pubs.items.ifmdm.links">[<a href="https://arxiv.org/abs/2412.04000">paper</a>] [<a href="https://bit.ly/ifmdm_supplementary">supplementary for videos</a>]</span>
+                [<button type="button" class="bibtex-btn" data-bibtex="ifmdm" aria-expanded="false">bibtex</button>]
             </div>
             <div class="pub-media">
                 <img src="assets/pub_ifmdm.png" class="pub-image" alt="IF-MDM overview" loading="lazy" decoding="async" />
@@ -157,10 +175,9 @@
                 Seonghyeon Nam, and
                 Seon Joo Kim.
             </div>
-            <div data-i18n-html="pubs.items.dife.links">
-                [<a href="https://openreview.net/forum?id=m67FNFdgLO9">paper</a>]
-                [<a href="https://github.com/kingsj0405/DIFE">code</a>]
-                [<a href="https://yangspace.co.kr/dife/">project page</a>]
+            <div class="pub-links-row">
+                <span data-i18n-html="pubs.items.dife.links">[<a href="https://openreview.net/forum?id=m67FNFdgLO9">paper</a>] [<a href="https://github.com/kingsj0405/DIFE">code</a>] [<a href="https://yangspace.co.kr/dife/">project page</a>]</span>
+                [<button type="button" class="bibtex-btn" data-bibtex="dife" aria-expanded="false">bibtex</button>]
             </div>
             <div class="pub-media">
                 <img src="assets/pub_dife.png" class="pub-image" alt="DIFE overview" loading="lazy" decoding="async" />
@@ -176,10 +193,9 @@
                 Sejong Yang, and
                 Seon Joo Kim.
             </div>
-            <div data-i18n-html="pubs.items.srflow.links">
-                [<a
-                    href="https://openaccess.thecvf.com/content/CVPR2021W/NTIRE/papers/Jo_SRFlow-DA_Super-Resolution_Using_Normalizing_Flow_With_Deep_Convolutional_Block_CVPRW_2021_paper.pdf">paper</a>]
-                [<a href="https://github.com/yhjo09/SRFlow-DA">code</a>]
+            <div class="pub-links-row">
+                <span data-i18n-html="pubs.items.srflow.links">[<a href="https://openaccess.thecvf.com/content/CVPR2021W/NTIRE/papers/Jo_SRFlow-DA_Super-Resolution_Using_Normalizing_Flow_With_Deep_Convolutional_Block_CVPRW_2021_paper.pdf">paper</a>] [<a href="https://github.com/yhjo09/SRFlow-DA">code</a>]</span>
+                [<button type="button" class="bibtex-btn" data-bibtex="srflow" aria-expanded="false">bibtex</button>]
             </div>
             <div class="pub-media">
                 <img src="assets/pub_dsr.png" class="pub-image" alt="SRFlow-DA overview" loading="lazy" decoding="async" />
@@ -194,10 +210,9 @@
                 Sejong Yang, and
                 Seon Joo Kim.
             </div>
-            <div data-i18n-html="pubs.items.esr.links">
-                [<a
-                    href="https://openaccess.thecvf.com/content_CVPRW_2020/papers/w31/Jo_Investigating_Loss_Functions_for_Extreme_Super-Resolution_CVPRW_2020_paper.pdf">paper</a>]
-                [<a href="https://github.com/kingsj0405/ciplab-NTIRE-2020">code</a>]
+            <div class="pub-links-row">
+                <span data-i18n-html="pubs.items.esr.links">[<a href="https://openaccess.thecvf.com/content_CVPRW_2020/papers/w31/Jo_Investigating_Loss_Functions_for_Extreme_Super-Resolution_CVPRW_2020_paper.pdf">paper</a>] [<a href="https://github.com/kingsj0405/ciplab-NTIRE-2020">code</a>]</span>
+                [<button type="button" class="bibtex-btn" data-bibtex="esr" aria-expanded="false">bibtex</button>]
             </div>
             <div class="pub-media">
                 <img src="assets/pub_esr.png" class="pub-image" alt="Extreme super-resolution overview" loading="lazy" decoding="async" />

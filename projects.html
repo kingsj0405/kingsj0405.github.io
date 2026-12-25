@@ -33,26 +33,36 @@
     <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png">
     <link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png">
     <title>Projects | Sejong Yang</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap">
     <script>
-      (function(){try{var p=new URLSearchParams(location.search).get("lang"),s=localStorage.getItem("preferred-language"),l=(p==="ko"||p==="en")?p:((s==="ko"||s==="en")?s:((navigator.language||"").toLowerCase().indexOf("ko")===0?"ko":"en"));if(l!=="en"){document.documentElement.setAttribute("data-i18n-pending","");setTimeout(function(){document.documentElement.removeAttribute("data-i18n-pending");},450);}}catch(e){}})();
+      (function(){try{var t=localStorage.getItem("preferred-theme");if(t==="dark"){document.documentElement.setAttribute("data-theme","dark");}var p=new URLSearchParams(location.search).get("lang"),s=localStorage.getItem("preferred-language"),l=(p==="ko"||p==="en")?p:((s==="ko"||s==="en")?s:((navigator.language||"").toLowerCase().indexOf("ko")===0?"ko":"en"));if(l!=="en"){document.documentElement.setAttribute("data-i18n-pending","");setTimeout(function(){document.documentElement.removeAttribute("data-i18n-pending");},450);}}catch(e){}})();
     </script>
-    <link rel="stylesheet" type="text/css" href="style.css?v=20261225">
-    <script src="/assets/js/i18n.js?v=20261225" defer></script>
+    <link rel="stylesheet" type="text/css" href="style.css?v=20261225-mono">
+    <script src="/assets/js/i18n.js?v=20261225-mono" defer></script>
 </head>
 
 <body data-page="projects">
-    <div class="topnav">
-        <a href="/" data-i18n="common.nav.home" data-localized-link="true">Home</a>
-        <a href="/pubs" data-i18n="common.nav.publications" data-localized-link="true">Publications</a>
-        <a class="active" href="/projects" data-i18n="common.nav.projects" data-localized-link="true">Projects</a>
-        <a href="/games/" title="Games &amp; Lab" data-i18n="common.nav.games" data-localized-link="true">Games &amp; Lab</a>
-        <a href="https://blog.yangspace.co.kr/" title="Blog" data-i18n="common.nav.blog">Blog</a>
-        <div class="lang-switcher" aria-label="Language switcher">
-            <button type="button" data-lang-switch="ko">KO</button>
-            <span>|</span>
-            <button type="button" data-lang-switch="en">EN</button>
+    <nav class="topnav" aria-label="Primary navigation">
+        <div class="topnav-inner">
+            <div class="topnav-links">
+                <a href="/" data-i18n="common.nav.home" data-localized-link="true">Home</a>
+                <a href="/pubs" data-i18n="common.nav.publications" data-localized-link="true">Publications</a>
+                <a class="active" href="/projects" data-i18n="common.nav.projects" data-localized-link="true">Projects</a>
+                <a href="/games/" title="Games &amp; Lab" data-i18n="common.nav.games" data-localized-link="true">Games &amp; Lab</a>
+                <a href="https://blog.yangspace.co.kr/" title="Blog" data-i18n="common.nav.blog">Blog</a>
+            </div>
+            <div class="topnav-controls">
+                <div class="lang-switcher" aria-label="Language switcher">
+                    <button type="button" data-lang-switch="ko">KO</button>
+                    <span>/</span>
+                    <button type="button" data-lang-switch="en">EN</button>
+                </div>
+                <button type="button" class="theme-toggle" data-theme-toggle aria-label="Toggle color theme">DARK</button>
+            </div>
         </div>
-    </div>
+    </nav>
 
     <!-- <div style="background-color: #eee; padding-bottom: 8px; margin-top: 10px;"> -->
     <div class="container">

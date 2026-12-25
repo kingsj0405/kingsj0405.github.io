@@ -1,11 +1,24 @@
 (function () {
     var STORAGE_KEY = "preferred-language";
+    var THEME_KEY = "preferred-theme";
     var QUERY_KEY = "lang";
     var SUPPORTED_LANGUAGES = ["ko", "en"];
-    var ASSET_VERSION = "20261225";
+    var ASSET_VERSION = "20261225-mono";
     var SITE_META = {
         createdYear: 2020,
-        updatedIso: "2026-12-25T19:00:00+09:00"
+        updatedIso: "2026-12-25T23:40:00+09:00"
+    };
+    var BIBTEX = {
+        kexaone2: "@article{lgai2026kexaone2,\n  title={K-EXAONE 2.0 Technical Report},\n  author={{LG AI Research}},\n  journal={arXiv preprint arXiv:2608.04505},\n  year={2026}\n}",
+        exaone45: "@article{lgai2026exaone45,\n  title={EXAONE 4.5 Technical Report},\n  author={{LG AI Research}},\n  journal={arXiv preprint arXiv:2604.08644},\n  year={2026}\n}",
+        kexaone: "@article{lgai2026kexaone,\n  title={K-EXAONE Technical Report},\n  author={{LG AI Research}},\n  journal={arXiv preprint arXiv:2601.01739},\n  year={2026}\n}",
+        kiriko: "@inproceedings{jung2027kiriko,\n  title={Kiriko: Compiling Shell Scripts for Policy-Constrained Execution},\n  author={Jung, Kiung and Jang, Jisoo and Lee, Yongju and Yang, Sejong and Ro, Won Woo and Song, Dokyung and Park, Yongjun},\n  booktitle={IEEE/ACM International Symposium on Code Generation and Optimization (CGO)},\n  year={2027}\n}",
+        onlinesam3d: "@inproceedings{bang2026online,\n  title={Online Open-Vocabulary 3D Segmentation by Separating Recognition from Association},\n  author={Bang, Jaehun and Lee, Junhee and Park, Sungjune and Yang, Sejong and Joo, Kyungdon},\n  booktitle={NeurIPS Workshops (VLM4RWD \\& ESR)},\n  year={2026}\n}",
+        watermark: "@inproceedings{choi2025watermark,\n  title={Visual Fidelity vs. Robustness: Trade-Off Analysis of Image Adversarial Watermark Mitigated by SSIM Loss},\n  author={Choi, Jiwoo and Kim, Jinwoo and Yang, Sejong and Kim, Seon Joo},\n  booktitle={ICLR Workshop on GenAI Watermarking},\n  year={2025}\n}",
+        ifmdm: "@article{yang2024ifmdm,\n  title={IF-MDM: Implicit Face Motion Diffusion Model for High-Fidelity Realtime Talking Head Generation},\n  author={Yang, Sejong and Oh, Seoung Wug and Zhou, Yang and Kim, Seon Joo},\n  journal={arXiv preprint arXiv:2412.04000},\n  year={2024}\n}",
+        dife: "@inproceedings{yang2022dife,\n  title={Dense Interspecies Face Embedding},\n  author={Yang, Sejong and Jeon, Subin and Nam, Seonghyeon and Kim, Seon Joo},\n  booktitle={Advances in Neural Information Processing Systems (NeurIPS)},\n  year={2022}\n}",
+        srflow: "@inproceedings{jo2021srflowda,\n  title={SRFlow-DA: Super-Resolution Using Normalizing Flow with Deep Convolutional Block},\n  author={Jo, Younghyun and Yang, Sejong and Kim, Seon Joo},\n  booktitle={CVPR Workshops},\n  year={2021}\n}",
+        esr: "@inproceedings{jo2020esr,\n  title={Investigating Loss Functions for Extreme Super-Resolution},\n  author={Jo, Younghyun and Yang, Sejong and Kim, Seon Joo},\n  booktitle={CVPR Workshops},\n  year={2020}\n}"
     };
     var currentDictionary = null;
 
@@ -19,9 +32,7 @@
             if (SUPPORTED_LANGUAGES.indexOf(saved) !== -1) {
                 return saved;
             }
-        } catch (e) {
-            // Ignore storage access errors in restricted contexts.
-        }
+        } catch (e) {}
 
         return navigator.language && navigator.language.toLowerCase().indexOf("ko") === 0 ? "ko" : "en";
     }
@@ -51,6 +62,85 @@
         }, dictionary);
     }
 
+    function applyTheme(theme) {
+        var next = theme === "dark" ? "dark" : "light";
+        document.documentElement.setAttribute("data-theme", next);
+        try {
+            window.localStorage.setItem(THEME_KEY, next);
+        } catch (e) {}
+        document.querySelectorAll("[data-theme-toggle]").forEach(function (btn) {
+            btn.textContent = next === "dark" ? "LIGHT" : "DARK";
+            btn.setAttribute("aria-pressed", next === "dark" ? "true" : "false");
+        });
+    }
+
+    function initThemeToggle() {
+        var saved = "light";
+        try {
+            var v = window.localStorage.getItem(THEME_KEY);
+            if (v === "dark" || v === "light") {
+                saved = v;
+            }
+        } catch (e) {}
+        applyTheme(saved);
+
+        document.querySelectorAll("[data-theme-toggle]").forEach(function (btn) {
+            btn.addEventListener("click", function () {
+                var current = document.documentElement.getAttribute("data-theme");
+                applyTheme(current === "dark" ? "light" : "dark");
+            });
+        });
+    }
+
+    function initBibtexButtons() {
+        document.querySelectorAll("[data-bibtex]").forEach(function (btn) {
+            var key = btn.getAttribute("data-bibtex");
+            var entry = BIBTEX[key];
+            if (!entry) {
+                return;
+            }
+            btn.addEventListener("click", function () {
+                var container = btn.closest(".pub");
+                if (!container) {
+                    return;
+                }
+                var existing = container.querySelector(".bibtex-box");
+                if (existing) {
+                    existing.remove();
+                    btn.setAttribute("aria-expanded", "false");
+                    return;
+                }
+
+                var box = document.createElement("div");
+                box.className = "bibtex-box";
+
+                var copyBtn = document.createElement("button");
+                copyBtn.type = "button";
+                copyBtn.className = "bibtex-copy";
+                copyBtn.textContent = "Copy";
+                copyBtn.addEventListener("click", function () {
+                    if (navigator.clipboard && navigator.clipboard.writeText) {
+                        navigator.clipboard.writeText(entry).then(function () {
+                            copyBtn.textContent = "Copied";
+                            setTimeout(function () {
+                                copyBtn.textContent = "Copy";
+                            }, 1400);
+                        });
+                    }
+                });
+
+                var pre = document.createElement("pre");
+                pre.textContent = entry;
+
+                box.appendChild(copyBtn);
+                box.appendChild(pre);
+                var linksRow = btn.closest(".pub-links-row") || btn.parentElement;
+                linksRow.insertAdjacentElement("afterend", box);
+                btn.setAttribute("aria-expanded", "true");
+            });
+        });
+    }
+
     function applyTranslations(dictionary) {
         currentDictionary = dictionary;
         document.documentElement.lang = dictionary.lang || "en";
@@ -78,14 +168,12 @@
             if (title) {
                 document.title = title;
             }
-
             if (ogTitle) {
                 var ogTitleMeta = document.getElementById("meta-og-title");
                 if (ogTitleMeta) {
                     ogTitleMeta.setAttribute("content", ogTitle);
                 }
             }
-
             if (description) {
                 var descriptionMeta = document.getElementById("meta-description");
                 if (descriptionMeta) {
@@ -105,13 +193,11 @@
         if (!window.location.hash) {
             return;
         }
-
         var targetId = decodeURIComponent(window.location.hash.slice(1));
         var target = document.getElementById(targetId);
         if (!target) {
             return;
         }
-
         window.requestAnimationFrame(function () {
             window.requestAnimationFrame(function () {
                 target.scrollIntoView({ block: "start" });
@@ -134,7 +220,6 @@
             if (!href || href.indexOf("http") === 0) {
                 return;
             }
-
             var url = new URL(href, window.location.origin);
             if (explicitLang) {
                 url.searchParams.set(QUERY_KEY, language);
@@ -206,12 +291,9 @@
                 if (SUPPORTED_LANGUAGES.indexOf(nextLanguage) === -1) {
                     return;
                 }
-
                 try {
                     window.localStorage.setItem(STORAGE_KEY, nextLanguage);
-                } catch (e) {
-                    // Ignore storage errors.
-                }
+                } catch (e) {}
                 updateLanguageUrl(nextLanguage);
                 boot(nextLanguage);
             });
@@ -241,6 +323,8 @@
     }
 
     document.addEventListener("DOMContentLoaded", function () {
+        initThemeToggle();
+        initBibtexButtons();
         attachLanguageSwitcher();
         initEmailToggle({
             home: {
@@ -253,9 +337,7 @@
         var language = resolveLanguage();
         try {
             window.localStorage.setItem(STORAGE_KEY, language);
-        } catch (e) {
-            // Ignore storage errors.
-        }
+        } catch (e) {}
         boot(language);
         window.addEventListener("load", restoreHashPosition, { once: true });
     });

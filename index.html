@@ -33,26 +33,57 @@
     <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png">
     <link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png">
     <title>Sejong Yang</title>
-    <script>
-      (function(){try{var p=new URLSearchParams(location.search).get("lang"),s=localStorage.getItem("preferred-language"),l=(p==="ko"||p==="en")?p:((s==="ko"||s==="en")?s:((navigator.language||"").toLowerCase().indexOf("ko")===0?"ko":"en"));if(l!=="en"){document.documentElement.setAttribute("data-i18n-pending","");setTimeout(function(){document.documentElement.removeAttribute("data-i18n-pending");},450);}}catch(e){}})();
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "Sejong Yang",
+      "alternateName": "양세종",
+      "url": "https://yangspace.co.kr/",
+      "image": "https://avatars.githubusercontent.com/u/13496612?v=4",
+      "jobTitle": "AI Scientist",
+      "worksFor": { "@type": "Organization", "name": "LG AI Research", "url": "https://www.lgresearch.ai/" },
+      "alumniOf": { "@type": "CollegeOrUniversity", "name": "Yonsei University" },
+      "sameAs": [
+        "https://github.com/kingsj0405",
+        "https://scholar.google.com/citations?user=qnIiorsAAAAJ",
+        "https://www.linkedin.com/in/sejong-yang-242696116/",
+        "https://x.com/kingsj0405_twit",
+        "https://www.threads.com/@kingsj0405",
+        "https://blog.yangspace.co.kr/"
+      ]
+    }
     </script>
-    <link rel="stylesheet" type="text/css" href="style.css?v=20261225">
-    <script src="/assets/js/i18n.js?v=20261225" defer></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap">
+    <script>
+      (function(){try{var t=localStorage.getItem("preferred-theme");if(t==="dark"){document.documentElement.setAttribute("data-theme","dark");}var p=new URLSearchParams(location.search).get("lang"),s=localStorage.getItem("preferred-language"),l=(p==="ko"||p==="en")?p:((s==="ko"||s==="en")?s:((navigator.language||"").toLowerCase().indexOf("ko")===0?"ko":"en"));if(l!=="en"){document.documentElement.setAttribute("data-i18n-pending","");setTimeout(function(){document.documentElement.removeAttribute("data-i18n-pending");},450);}}catch(e){}})();
+    </script>
+    <link rel="stylesheet" type="text/css" href="style.css?v=20261225-mono">
+    <script src="/assets/js/i18n.js?v=20261225-mono" defer></script>
 </head>
 
 <body data-page="home">
-    <div class="topnav">
-        <a class="active" href="/" data-i18n="common.nav.home" data-localized-link="true">Home</a>
-        <a href="/pubs" data-i18n="common.nav.publications" data-localized-link="true">Publications</a>
-        <a href="/projects" data-i18n="common.nav.projects" data-localized-link="true">Projects</a>
-        <a href="/games/" title="Games &amp; Lab" data-i18n="common.nav.games" data-localized-link="true">Games &amp; Lab</a>
-        <a href="https://blog.yangspace.co.kr/" title="Blog" data-i18n="common.nav.blog">Blog</a>
-        <div class="lang-switcher" aria-label="Language switcher">
-            <button type="button" data-lang-switch="ko">KO</button>
-            <span>|</span>
-            <button type="button" data-lang-switch="en">EN</button>
+    <nav class="topnav" aria-label="Primary navigation">
+        <div class="topnav-inner">
+            <div class="topnav-links">
+                <a class="active" href="/" data-i18n="common.nav.home" data-localized-link="true">Home</a>
+                <a href="/pubs" data-i18n="common.nav.publications" data-localized-link="true">Publications</a>
+                <a href="/projects" data-i18n="common.nav.projects" data-localized-link="true">Projects</a>
+                <a href="/games/" title="Games &amp; Lab" data-i18n="common.nav.games" data-localized-link="true">Games &amp; Lab</a>
+                <a href="https://blog.yangspace.co.kr/" title="Blog" data-i18n="common.nav.blog">Blog</a>
+            </div>
+            <div class="topnav-controls">
+                <div class="lang-switcher" aria-label="Language switcher">
+                    <button type="button" data-lang-switch="ko">KO</button>
+                    <span>/</span>
+                    <button type="button" data-lang-switch="en">EN</button>
+                </div>
+                <button type="button" class="theme-toggle" data-theme-toggle aria-label="Toggle color theme">DARK</button>
+            </div>
         </div>
-    </div>
+    </nav>
 
     <!-- idea: have a javascript animated loss function converging in the header? :p -->
     <div id="dhead" class="container">
@@ -65,29 +96,27 @@
                 <h2 data-i18n="home.hero.subtitle">Multimodal foundation models and long-horizon coding agents</h2>
                 <div id="dico">
                     <p>
-                    |
                     <a href="https://www.linkedin.com/in/sejong-yang-242696116/" title="LinkedIn">LinkedIn</a>
-                    |
+                    /
                     <a href="https://drive.google.com/file/d/18-uqHoLlOQ-WDwoyiUdCmTNqDY0nt9tf/view" title="CV">CV</a>
-                    |
+                    /
                     <a href="https://blog.yangspace.co.kr/" title="Blog">Blog</a>
-                    |
-                    <a href="https://www.instagram.com/kingsj0405/" title="Instagram">Instagram</a>
-                    |
-                    <br>
-                    |
+                    /
                     <a href="https://github.com/kingsj0405" title="GitHub">GitHub</a>
-                    |
-                    <a href="https://scholar.google.com/citations?user=qnIiorsAAAAJ" title="GoogleScholar">Google Scholar</a>
-                    |
-                    <a href="https://x.com/kingsj0405_twit" title="Twitter">Twitter</a>
-                    |
+                    /
+                    <a href="https://scholar.google.com/citations?user=qnIiorsAAAAJ" title="GoogleScholar">Scholar</a>
+                    /
+                    <a href="https://x.com/kingsj0405_twit" title="Twitter">X</a>
+                    /
                     <a href="https://www.threads.com/@kingsj0405" title="Threads" target="_blank" rel="noopener noreferrer">Threads</a>
-                    |
+                    /
+                    <a href="https://www.instagram.com/kingsj0405/" title="Instagram">Instagram</a>
                     </p>
                 </div>
-                <button id="iemail" class="link-button" type="button" data-i18n="home.hero.showEmail">Show Email</button>
-                <div id="demail"></div>
+                <div class="hero-email-row">
+                    <button id="iemail" class="link-button" type="button" data-i18n="home.hero.showEmail">Show Email</button>
+                    <div id="demail"></div>
+                </div>
             </div>
         </div>
     </div>
@@ -187,7 +216,7 @@
         </section>
     </div>
 
-    <div class="container">
+    <div class="container timeline-section">
         <div class="entry row">
             <div class="timespan" data-i18n-html="home.timeline.lgai_current.timespan">
                 2026.03<br>-<br>present
@@ -338,8 +367,9 @@
                 LG AI Research (incl. Sejong Yang, <em>Core Contributor</em>).
             </div>
             <p class="pub-summary" data-i18n="home.selected.kexaone2.summary">LG AI Research’s frontier foundation model report; contributed as a core contributor across multimodal and agent tracks.</p>
-            <div data-i18n-html="home.selected.kexaone2.links">
-                [<a href="https://arxiv.org/abs/2608.04505">paper</a>]
+            <div class="pub-links-row">
+                <span data-i18n-html="home.selected.kexaone2.links">[<a href="https://arxiv.org/abs/2608.04505">paper</a>]</span>
+                [<button type="button" class="bibtex-btn" data-bibtex="kexaone2" aria-expanded="false">bibtex</button>]
             </div>
         </div>
 
@@ -350,8 +380,9 @@
                 LG AI Research (incl. Sejong Yang, <em>Core Contributor</em>).
             </div>
             <p class="pub-summary" data-i18n="home.selected.exaone45.summary">Hybrid vision-language model unifying reasoning and non-reasoning in a single model.</p>
-            <div data-i18n-html="home.selected.exaone45.links">
-                [<a href="https://arxiv.org/abs/2604.08644">paper</a>] [<a href="https://huggingface.co/LGAI-EXAONE/EXAONE-4.5-33B">model</a>]
+            <div class="pub-links-row">
+                <span data-i18n-html="home.selected.exaone45.links">[<a href="https://arxiv.org/abs/2604.08644">paper</a>] [<a href="https://huggingface.co/LGAI-EXAONE/EXAONE-4.5-33B">model</a>]</span>
+                [<button type="button" class="bibtex-btn" data-bibtex="exaone45" aria-expanded="false">bibtex</button>]
             </div>
         </div>
 
@@ -368,8 +399,9 @@
                 Yongjun Park.
             </div>
             <p class="pub-summary" data-i18n="home.selected.kiriko.summary">Compiles POSIX shell scripts through MLIR and LLVM into native code for policy-constrained execution.</p>
-            <div data-i18n-html="home.selected.kiriko.links">
-                [<a href="https://github.com/kiungjung/Kiriko">code</a>]
+            <div class="pub-links-row">
+                <span data-i18n-html="home.selected.kiriko.links">[<a href="https://github.com/kiungjung/Kiriko">code</a>]</span>
+                [<button type="button" class="bibtex-btn" data-bibtex="kiriko" aria-expanded="false">bibtex</button>]
             </div>
         </div>
 
@@ -377,7 +409,7 @@
             <div class="pub-title">ClaudeCODEXaone</div>
             <div class="pub-venue" data-i18n="projects.recent.claude.label">2026 · Personal open source</div>
             <p class="pub-summary" data-i18n="projects.recent.claude.desc">I built this set of Claude Code plugins to ask Codex and K-EXAONE to review the same design independently, then have Claude compare their answers. It also includes a tool I use to turn English drafts into Korean reports.</p>
-            <div data-i18n-html="projects.recent.claude.links">[<a href="https://github.com/kingsj0405/ClaudeCODEXaone">GitHub · setup and examples</a>]</div>
+            <div class="pub-links-row" data-i18n-html="projects.recent.claude.links">[<a href="https://github.com/kingsj0405/ClaudeCODEXaone">GitHub · setup and examples</a>]</div>
         </div>
 
         <div class="pub">
@@ -390,10 +422,13 @@
                 Seon Joo Kim.
             </div>
             <p class="pub-summary" data-i18n="home.selected.dife.summary">Dense facial correspondence across species—from humans to animals and cartoons—in a shared embedding space.</p>
-            <div data-i18n-html="home.selected.dife.links">
+            <div class="pub-links-row">
+                <span data-i18n-html="home.selected.dife.links">
                 [<a href="https://openreview.net/forum?id=m67FNFdgLO9">paper</a>]
                 [<a href="https://github.com/kingsj0405/DIFE">code</a>]
                 [<a href="https://yangspace.co.kr/dife/">project page</a>]
+                </span>
+                [<button type="button" class="bibtex-btn" data-bibtex="dife" aria-expanded="false">bibtex</button>]
             </div>
             <div class="pub-media">
                 <img src="assets/pub_dife.png" class="pub-image" alt="Dense Interspecies Face Embedding overview" loading="lazy" decoding="async" />
@@ -417,7 +452,7 @@
 
     <div class="container">
         <div class="ctitle" data-i18n="home.sections.misc">Miscellanies</div>
-        <ul style="padding-left: 10px;">
+        <ul class="misc-list">
             <li data-i18n-html="home.misc.games">
                 I enjoy <b>buying</b> many kinds of steam games.<br><img src="assets/gabe_logal_newell.jpg" class="pub-image" />
             </li>
