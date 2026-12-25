@@ -2,13 +2,25 @@
     var STORAGE_KEY = "preferred-language";
     var QUERY_KEY = "lang";
     var SUPPORTED_LANGUAGES = ["ko", "en"];
-    var repoMetadata = null;
+    var ASSET_VERSION = "20261225";
+    var SITE_META = {
+        createdYear: 2020,
+        updatedIso: "2026-12-25T19:00:00+09:00"
+    };
     var currentDictionary = null;
 
+    function revealPage() {
+        document.documentElement.removeAttribute("data-i18n-pending");
+    }
+
     function detectPreferredLanguage() {
-        var saved = window.localStorage.getItem(STORAGE_KEY);
-        if (SUPPORTED_LANGUAGES.indexOf(saved) !== -1) {
-            return saved;
+        try {
+            var saved = window.localStorage.getItem(STORAGE_KEY);
+            if (SUPPORTED_LANGUAGES.indexOf(saved) !== -1) {
+                return saved;
+            }
+        } catch (e) {
+            // Ignore storage access errors in restricted contexts.
         }
 
         return navigator.language && navigator.language.toLowerCase().indexOf("ko") === 0 ? "ko" : "en";
@@ -85,6 +97,7 @@
         updateFooter(dictionary);
         updateLanguageSwitcher(dictionary.lang || "en");
         updateLocalizedLinks(dictionary.lang || "en");
+        revealPage();
         restoreHashPosition();
     }
 
@@ -115,6 +128,7 @@
     }
 
     function updateLocalizedLinks(language) {
+        var explicitLang = getLanguageFromUrl();
         document.querySelectorAll("[data-localized-link]").forEach(function (link) {
             var href = link.getAttribute("href");
             if (!href || href.indexOf("http") === 0) {
@@ -122,7 +136,11 @@
             }
 
             var url = new URL(href, window.location.origin);
-            url.searchParams.set(QUERY_KEY, language);
+            if (explicitLang) {
+                url.searchParams.set(QUERY_KEY, language);
+            } else {
+                url.searchParams.delete(QUERY_KEY);
+            }
             link.setAttribute("href", url.pathname + url.search + url.hash);
         });
     }
@@ -133,14 +151,16 @@
             timeZone: "Asia/Seoul",
             day: "2-digit",
             month: "short",
-            year: "numeric",
-            hour: "2-digit",
-            minute: "2-digit",
-            timeZoneName: "short"
+            year: "numeric"
         });
     }
 
     function updateFooter(dictionary) {
+        var startYearNode = document.getElementById("cr_from");
+        if (startYearNode) {
+            startYearNode.textContent = String(SITE_META.createdYear);
+        }
+
         var yearNode = document.getElementById("cr_end");
         if (yearNode) {
             yearNode.textContent = String(new Date().getUTCFullYear());
@@ -151,34 +171,10 @@
             titleNode.textContent = document.title;
         }
 
-        if (!repoMetadata) {
-            fetch("https://api.github.com/users/kingsj0405/repos")
-                .then(function (response) {
-                    return response.json();
-                })
-                .then(function (repos) {
-                    repoMetadata = repos.find(function (repo) {
-                        return repo.name === "kingsj0405.github.io";
-                    }) || null;
-                    updateFooter(dictionary);
-                })
-                .catch(function () {
-                    var lastUpdatedNode = document.getElementById("last_update");
-                    if (lastUpdatedNode) {
-                        lastUpdatedNode.textContent = "";
-                    }
-                });
-            return;
-        }
-
-        var startYearNode = document.getElementById("cr_from");
-        if (startYearNode && repoMetadata.created_at) {
-            startYearNode.textContent = String(new Date(repoMetadata.created_at).getUTCFullYear());
-        }
-
         var lastUpdatedNode = document.getElementById("last_update");
-        if (lastUpdatedNode && repoMetadata.pushed_at) {
-            lastUpdatedNode.textContent = getNestedValue(dictionary, "common.footer.lastUpdated") + ": " + formatLastUpdated(repoMetadata.pushed_at, dictionary.lang || "en");
+        if (lastUpdatedNode && SITE_META.updatedIso) {
+            var label = getNestedValue(dictionary, "common.footer.lastUpdated") || "Last updated";
+            lastUpdatedNode.textContent = label + ": " + formatLastUpdated(SITE_META.updatedIso, dictionary.lang || "en");
         }
     }
 
@@ -211,7 +207,11 @@
                     return;
                 }
 
-                window.localStorage.setItem(STORAGE_KEY, nextLanguage);
+                try {
+                    window.localStorage.setItem(STORAGE_KEY, nextLanguage);
+                } catch (e) {
+                    // Ignore storage errors.
+                }
                 updateLanguageUrl(nextLanguage);
                 boot(nextLanguage);
             });
@@ -219,8 +219,11 @@
     }
 
     function boot(language) {
-        fetch("/assets/i18n/" + language + ".json", { cache: "no-store" })
+        fetch("/assets/i18n/" + language + ".json?v=" + ASSET_VERSION)
             .then(function (response) {
+                if (!response.ok) {
+                    throw new Error("Failed to load i18n dictionary: " + response.status);
+                }
                 return response.json();
             })
             .then(function (dictionary) {
@@ -230,6 +233,10 @@
                 if (button && email && email.dataset.shown === "true") {
                     button.textContent = getNestedValue(dictionary, "home.hero.hideEmail") || button.textContent;
                 }
+            })
+            .catch(function () {
+                revealPage();
+                updateFooter({ lang: language });
             });
     }
 
@@ -244,8 +251,11 @@
             }
         });
         var language = resolveLanguage();
-        window.localStorage.setItem(STORAGE_KEY, language);
-        updateLanguageUrl(language);
+        try {
+            window.localStorage.setItem(STORAGE_KEY, language);
+        } catch (e) {
+            // Ignore storage errors.
+        }
         boot(language);
         window.addEventListener("load", restoreHashPosition, { once: true });
     });

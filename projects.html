@@ -13,9 +13,11 @@
       gtag('config', 'G-P3WVFM8R4D');
     </script>
     <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-    <meta id="meta-og-title" name="title" property="og:title" content="Sejong Yang's Homepage (YangSpace)">
+    <meta id="meta-og-title" name="title" property="og:title" content="Projects - Sejong Yang (YangSpace)">
     <meta name="type" property="og:type" content="website">
-    <meta name="image" property="og:image" content="https://avatars.githubusercontent.com/u/13496612?v=4">
+    <meta name="image" property="og:image" content="https://yangspace.co.kr/assets/og-yangspace.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
     <meta id="meta-description" name="description" property="og:description" content="Sejong Yang’s projects in coding agents, shell compilation, 3D vision, and generative models.">
     <meta property="og:site_name" content="YangSpace">
     <meta name="twitter:card" content="summary_large_image">
@@ -23,14 +25,19 @@
     <meta name="twitter:creator" content="@kingsj0405_twit">
     <meta name="twitter:title" content="Projects - Sejong Yang (YangSpace)">
     <meta name="twitter:description" content="Sejong Yang’s projects in coding agents, shell compilation, 3D vision, and generative models.">
-    <meta name="twitter:image" content="https://avatars.githubusercontent.com/u/13496612?v=4">
+    <meta name="twitter:image" content="https://yangspace.co.kr/assets/og-yangspace.png">
     <meta name="author" content="Sejong Yang">
-    <meta name="url" property="og:url" content="https://yangspace.co.kr">
-    <link rel="shortcut icon"
-        href="https://scholar.googleusercontent.com/citations?view_op=view_photo&user=qnIiorsAAAAJ&citpid=2">
-    <title>Sejong Yang</title>
-    <link rel="stylesheet" type="text/css" href="style.css">
-    <script src="/assets/js/i18n.js" defer></script>
+    <meta name="url" property="og:url" content="https://yangspace.co.kr/projects">
+    <link rel="canonical" href="https://yangspace.co.kr/projects">
+    <link rel="icon" href="/favicon.ico" sizes="any">
+    <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png">
+    <title>Projects | Sejong Yang</title>
+    <script>
+      (function(){try{var p=new URLSearchParams(location.search).get("lang"),s=localStorage.getItem("preferred-language"),l=(p==="ko"||p==="en")?p:((s==="ko"||s==="en")?s:((navigator.language||"").toLowerCase().indexOf("ko")===0?"ko":"en"));if(l!=="en"){document.documentElement.setAttribute("data-i18n-pending","");setTimeout(function(){document.documentElement.removeAttribute("data-i18n-pending");},450);}}catch(e){}})();
+    </script>
+    <link rel="stylesheet" type="text/css" href="style.css?v=20261225">
+    <script src="/assets/js/i18n.js?v=20261225" defer></script>
 </head>
 
 <body data-page="projects">
@@ -38,8 +45,7 @@
         <a href="/" data-i18n="common.nav.home" data-localized-link="true">Home</a>
         <a href="/pubs" data-i18n="common.nav.publications" data-localized-link="true">Publications</a>
         <a class="active" href="/projects" data-i18n="common.nav.projects" data-localized-link="true">Projects</a>
-        <a href="/games/" title="Games" data-i18n="common.nav.games" data-localized-link="true">Games</a>
-        <a href="/#sheep-three-bell" title="Sheep Three Bell Logo" data-i18n="common.nav.sheepGallery" data-localized-link="true">Sheep Three Bell Logo</a>
+        <a href="/games/" title="Games &amp; Lab" data-i18n="common.nav.games" data-localized-link="true">Games &amp; Lab</a>
         <a href="https://blog.yangspace.co.kr/" title="Blog" data-i18n="common.nav.blog">Blog</a>
         <div class="lang-switcher" aria-label="Language switcher">
             <button type="button" data-lang-switch="ko">KO</button>
@@ -86,7 +92,7 @@
                 Deepali Aneja.
             </div>
             <div class="pub-media">
-                <img src="assets/proj_diff.png" class="pub-image" />
+                <img src="assets/proj_diff.png" class="pub-image" alt="Diffusion feature-based filter overview" loading="lazy" decoding="async" />
             </div>
             <div data-i18n-html="projects.research.diff.links">
                 [<a href="https://drive.google.com/file/d/1c16nwpJDdNMxjo1DaYs8aQxt5Y6ic0Sa">Technical Report</a>]
@@ -104,7 +110,7 @@
                 Seon Joo Kim.
             </div>
             <div class="pub-media">
-                <img src="assets/proj_thmm_dit.gif" class="pub-image" />
+                <img src="assets/proj_thmm_dit.gif" class="pub-image" alt="THMM-DiT talking head motion modeling demo" loading="lazy" decoding="async" />
             </div>
             <div data-i18n-html="projects.research.thmm.links">
                 [<a href="https://openreview.net/forum?id=6nNO2iscsQL">Technical Report</a>]
@@ -155,7 +161,7 @@
                 <p>- 3D Point Cloud needs sampling of large datapoint <br>- Try Classification, Registration, Restoration efficiently <br>- Try unsupervised learning for importance score like pruning <br>- Failed due to there is no concrete criteria like weight norm</p>
             </div>
             <div class="pub-media">
-                <img src="assets/proj_ssn.png" class="pub-image" />
+                <img src="assets/proj_ssn.png" class="pub-image" alt="SimplerSampleNet overview" loading="lazy" decoding="async" />
             </div>
         </div>
 
@@ -188,7 +194,7 @@
                 [<a href="https://youtu.be/jjAswMaWJKI">Video - Demo</a>]
             </div>
             <div class="videowrapper">
-                <iframe width="560" height="315" src="https://www.youtube.com/embed/oFbcspyy1Jc" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+                <iframe width="560" height="315" src="https://www.youtube.com/embed/oFbcspyy1Jc" title="Korean OCR demo video" loading="lazy" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
             </div>
         </div>
 
@@ -206,7 +212,7 @@
                 [<a href="https://github.com/kingsj0405/Face-Aging-CAAE">code</a>]
             </div>
             <div class="videowrapper">
-                <iframe width="560" height="315" src="https://www.youtube.com/embed/WOGIrbQ8WWk" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+                <iframe width="560" height="315" src="https://www.youtube.com/embed/WOGIrbQ8WWk" title="Face Aging demo video" loading="lazy" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
             </div>
         </div>
 
@@ -233,7 +239,7 @@
                 Sejong Yang
             </div>
             <div class="videowrapper">
-                <iframe width="560" height="315" src="https://www.youtube.com/embed/_CmVuDBP-tU" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+                <iframe width="560" height="315" src="https://www.youtube.com/embed/_CmVuDBP-tU" title="Sheep Runner Unity game demo" loading="lazy" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
             </div>
         </div>
 
@@ -242,9 +248,6 @@
             <div class="pub-venue">2020.06</div>
             <div class="pub-authors">
                 Sejong Yang
-            </div>
-            <div data-i18n-html="projects.engineering.spam.links">
-                [<a href="https://github.com/kingsj0405/SRPruning">Code</a>]
             </div>
             <div data-i18n-html="projects.engineering.spam.desc">
                 <p>- <a href="https://campaign.naver.com/airush/">NAVER AI Rush 2020</a> 1 Round <br>- Advance to the next round with Rank 23 <br>- Try multiple classification models like ResNet, EfficientNet <br>- Try multiple ways to deal with data imbalance like Focal Loss, Label Smoothing, Temperature Scaling <br>- Try multiple optimizers and schedulers like RAdam, CosineLRScheduler</p>
@@ -290,7 +293,7 @@
                 <p>Gloves Hand recognition with OpenCV<br>Jingle Bell rings when hands are on each bell on the screen</p>
             </div>
             <div class="pub-media">
-                <img src="assets/proj_prismx.png" class="pub-image" />
+                <img src="assets/proj_prismx.png" class="pub-image" alt="AR Jingle Bell demo" loading="lazy" decoding="async" />
             </div>
         </div>
 
@@ -300,8 +303,6 @@
             More on <a href="https://scholar.google.com.sg/citations?hl=en&pli=1&user=qnIiorsAAAAJ">Google Scholar</a>
         </div> -->
     </div>
-
-    <br><br><br><br><br><br><br><br><br><br><br>
 
     <footer>
         <div>

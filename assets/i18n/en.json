@@ -5,7 +5,7 @@
       "home": "Home",
       "publications": "Publications",
       "projects": "Projects",
-      "games": "Games",
+      "games": "Games & Lab",
       "sheepGallery": "Sheep Three Bell Logo",
       "blog": "Blog"
     },
@@ -25,12 +25,17 @@
       "showEmail": "Show Email",
       "hideEmail": "Hide Email"
     },
+    "now": {
+      "label": "Now · 2026.12",
+      "copy": "At EXAONE Lab, I’m focusing on video and document understanding in multimodal models alongside training data, post-training, and reproducible evaluation for long-horizon coding agents. Outside work, I write Korean essays on agents and research craft."
+    },
     "blog": {
       "kicker": "View-count ranking",
       "title": "Best-Sellers! And Yes, Here Are the View Counts",
       "intro": "1,166 page views over the last month · as of Dec 3, 2026 · ordered by the Oopy console. The number beside each essay is its 1-month views and its share of all page views.",
       "cta": "Read more on the blog",
       "newsletterCta": "Read past issues and subscribe on Maily",
+      "guestbookCta": "Reader’s wall",
       "entries": {
         "sohak": {
           "title": "Not the Great Learning but the Small Learning",
@@ -100,8 +105,11 @@
       "misc": "Miscellanies"
     },
     "selected": {
+      "allPubs": "All publications (10) →",
+      "allProjects": "All projects →",
       "exaone45": {
-        "links": "[<a href=\"https://arxiv.org/abs/2604.08644\">paper</a>]"
+        "summary": "Hybrid vision-language model unifying reasoning and non-reasoning in a single model.",
+        "links": "[<a href=\"https://arxiv.org/abs/2604.08644\">paper</a>] [<a href=\"https://huggingface.co/LGAI-EXAONE/EXAONE-4.5-33B\">model</a>]"
       },
       "ifmdm": {
         "links": "[<a href=\"https://arxiv.org/abs/2412.04000\">paper</a>] [<a href=\"https://bit.ly/ifmdm_supplementary\">supplementary videos</a>]"
@@ -113,12 +121,15 @@
         "links": "[<a href=\"https://openreview.net/forum?id=6nNO2iscsQL\">technical report</a>] [<a href=\"https://docs.google.com/presentation/d/1mDKLJlungPYJEK7jARTxneJoeNtD8T485c9YvLBQpSk\">Google presentation</a>]"
       },
       "dife": {
+        "summary": "Dense facial correspondence across species—from humans to animals and cartoons—in a shared embedding space.",
         "links": "[<a href=\"https://openreview.net/forum?id=m67FNFdgLO9\">paper</a>] [<a href=\"https://github.com/kingsj0405/DIFE\">code</a>] [<a href=\"https://yangspace.co.kr/dife/\">project page</a>]"
       },
       "kexaone2": {
+        "summary": "LG AI Research’s frontier foundation model report; contributed as a core contributor across multimodal and agent tracks.",
         "links": "[<a href=\"https://arxiv.org/abs/2608.04505\">paper</a>]"
       },
       "kiriko": {
+        "summary": "Compiles POSIX shell scripts through MLIR and LLVM into native code for policy-constrained execution.",
         "links": "[<a href=\"https://github.com/kiungjung/Kiriko\">code</a>]"
       },
       "onlinesam3d": {
@@ -127,6 +138,12 @@
       "watermark": {
         "links": "[<a href=\"https://openreview.net/forum?id=MS7QPrBngC\">paper</a>]"
       }
+    },
+    "lab": {
+      "kicker": "Interactive Lab",
+      "title": "Deterministic browser games for agents, plus interactive essays",
+      "desc": "Seven browser games built with a uniform window.Agent bridge for reproducible simulation trajectories, alongside the Mercator vs. Equal Earth Map Lab.",
+      "cta": "Explore Games & Lab →"
     },
     "misc": {
       "games": "I enjoy <b>buying</b> many kinds of Steam games.<br><img src=\"assets/gabe_logal_newell.jpg\" class=\"pub-image\" width=\"1280\" height=\"720\" alt=\"Gabe Newell as the patron saint of Steam sales\" />",
@@ -212,7 +229,6 @@
         "desc": "<p>- Image classification with landmark location labels<br>- Tried multiple models including EfficientNet, ResNet, ResNeXt, and MoCo v2<br>- Won event prize money for sharing the code</p>"
       },
       "spam": {
-        "links": "[<a href=\"https://github.com/kingsj0405/SRPruning\">code</a>]",
         "desc": "<p>- Participated in <a href=\"https://campaign.naver.com/airush/\">NAVER AI Rush 2020</a> round 1<br>- Advanced to the next round with rank 23<br>- Tried multiple classification models such as ResNet and EfficientNet<br>- Explored focal loss, label smoothing, and temperature scaling for imbalance<br>- Compared optimizers and schedulers such as RAdam and CosineLRScheduler</p>"
       },
       "blog": {
@@ -322,5 +338,75 @@
         "links": "[<a href=\"https://openreview.net/forum?id=MS7QPrBngC\">paper</a>]"
       }
     }
+  },
+  "games": {
+    "meta": {
+      "title": "Games & Lab | Sejong Yang",
+      "ogTitle": "Games & Lab — Sejong Yang (YangSpace)",
+      "description": "Deterministic browser games with a uniform agent bridge, plus interactive visual labs and Codex pets."
+    },
+    "sections": {
+      "games": "Agent-Ready Browser Games",
+      "lab": "Interactive Labs & Companions"
+    },
+    "intro": "Simple, open-source-inspired browser games — playable on desktop &amp; mobile, no install. Each one ships a uniform <b>agent bridge</b> (<code>window.Agent</code>) so a headless harness can read state, enumerate legal actions, and drive the game deterministically — built for generating computer-use agent simulation data.",
+    "tiles": {
+      "lastVote": {
+        "name": "Agentling: Last Vote",
+        "desc": "Teach one rule to your character, then watch alliances, suspicion, and the final exile vote unfold.",
+        "flag": "AI social drama · deterministic"
+      },
+      "g2048": {
+        "name": "2048",
+        "desc": "Slide & merge tiles to 2048. Four actions, fully deterministic.",
+        "flag": "Turn-based"
+      },
+      "sokoban": {
+        "name": "Sokoban",
+        "desc": "Push every box onto a target. Spatial planning, undo supported.",
+        "flag": "Turn-based"
+      },
+      "minesweeper": {
+        "name": "Minesweeper",
+        "desc": "Reveal & flag a 9×9 board. First click always safe; logical deduction.",
+        "flag": "Turn-based"
+      },
+      "dungeon": {
+        "name": "Mini Dungeon",
+        "desc": "A tiny turn-based roguelike (Pixel Dungeon inspired): explore, fight, descend.",
+        "flag": "Turn-based · roguelike"
+      },
+      "unciv": {
+        "name": "Unciv",
+        "desc": "Open-source Civ V remake, ported to the browser (TeaVM). The heavyweight track.",
+        "flag": "Turn-based · strategy"
+      },
+      "tridichess": {
+        "name": "Tridichess",
+        "desc": "Star Trek 3D chess with an AI opponent, tutorial, and Korean rulebook.",
+        "flag": "Turn-based · 3D chess"
+      },
+      "maps": {
+        "name": "Map Lab",
+        "desc": "Compare Mercator and Equal Earth projections side by side with synchronized zoom and local distortion readout.",
+        "flag": "Interactive atlas · D3"
+      },
+      "samjong": {
+        "name": "Samjong (Codex Pet)",
+        "desc": "A curious woolly research lamb wearing three brass bells — preview live sprite states and install in Codex.",
+        "flag": "Codex Pet v2"
+      },
+      "sejongyang": {
+        "name": "Sejongyang (Codex Pet)",
+        "desc": "A cheerful white sheep in an ikseongwan and red royal robe, spun off from the Sheep Three Bell logo.",
+        "flag": "Codex Pet v2"
+      },
+      "letterTalk": {
+        "name": "Reader’s Wall",
+        "desc": "Login-free Korean guestbook for readers of the Sejongyang essay letter.",
+        "flag": "Community · Korean"
+      }
+    },
+    "note": "<b>For agents / data generation.</b> Open any game and use its <code>window.Agent</code> API: <code>getState()</code>, <code>getActions()</code>, <code>dispatch(action)</code>, <code>reset(seed)</code>, <code>isTerminal()</code>, <code>getScore()</code>, <code>captureFrame()</code>. Every <code>dispatch</code> emits an <code>agent:step</code> event on <code>window</code>. Turn-based by design — VLM agents aren't penalized by latency, and seeded RNG makes trajectories reproducible."
   }
 }

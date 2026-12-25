@@ -5,7 +5,7 @@
       "home": "홈",
       "publications": "논문",
       "projects": "프로젝트",
-      "games": "게임",
+      "games": "게임·랩",
       "sheepGallery": "양세종 로고",
       "blog": "블로그"
     },
@@ -25,12 +25,17 @@
       "showEmail": "이메일 보기",
       "hideEmail": "이메일 숨기기"
     },
+    "now": {
+      "label": "Now · 2026.12",
+      "copy": "EXAONE Lab에서 멀티모달 모델의 비디오·문서 이해와 장기 코딩 에이전트용 학습 데이터·사후학습·재현 가능한 평가를 집중적으로 다루고 있습니다. 일 밖에서는 에이전트와 연구 조직에 관한 한국어 에세이를 씁니다."
+    },
     "blog": {
       "kicker": "조회수 랭킹",
       "title": "많이 팔린 글! 조회수도 함께 보여드립니다",
       "intro": "최근 1개월 1,166 PV · 2026.12.03 기준 · 우피 콘솔 조회수 순. 카드 옆 숫자는 이 글의 1개월 조회수와 전체 페이지뷰 대비 비중입니다.",
       "cta": "블로그에서 더 읽기",
       "newsletterCta": "메일리에서 지난 호 보기 · 구독",
+      "guestbookCta": "독자 담벼락",
       "entries": {
         "sohak": {
           "title": "대학이 아니라 소학",
@@ -100,8 +105,11 @@
       "misc": "기타"
     },
     "selected": {
+      "allPubs": "전체 논문 보기 (10편) →",
+      "allProjects": "전체 프로젝트 보기 →",
       "exaone45": {
-        "links": "[<a href=\"https://arxiv.org/abs/2604.08644\">논문</a>]"
+        "summary": "reasoning과 non-reasoning을 하나의 모델에 통합한 하이브리드 비전-언어 모델(VLM).",
+        "links": "[<a href=\"https://arxiv.org/abs/2604.08644\">논문</a>] [<a href=\"https://huggingface.co/LGAI-EXAONE/EXAONE-4.5-33B\">모델</a>]"
       },
       "ifmdm": {
         "links": "[<a href=\"https://arxiv.org/abs/2412.04000\">논문</a>] [<a href=\"https://bit.ly/ifmdm_supplementary\">보충 영상</a>]"
@@ -113,12 +121,15 @@
         "links": "[<a href=\"https://openreview.net/forum?id=6nNO2iscsQL\">기술 보고서</a>] [<a href=\"https://docs.google.com/presentation/d/1mDKLJlungPYJEK7jARTxneJoeNtD8T485c9YvLBQpSk\">구글 발표자료</a>]"
       },
       "dife": {
+        "summary": "사람·동물·만화 얼굴 사이의 조밀한 대응점을 하나의 임베딩 공간에서 학습한 이종 얼굴 표현 모델.",
         "links": "[<a href=\"https://openreview.net/forum?id=m67FNFdgLO9\">논문</a>] [<a href=\"https://github.com/kingsj0405/DIFE\">코드</a>] [<a href=\"https://yangspace.co.kr/dife/\">프로젝트 페이지</a>]"
       },
       "kexaone2": {
+        "summary": "LG AI Research의 프론티어 파운데이션 모델 기술 보고서. 멀티모달·에이전트 트랙 Core Contributor로 참여.",
         "links": "[<a href=\"https://arxiv.org/abs/2608.04505\">논문</a>]"
       },
       "kiriko": {
+        "summary": "정책 제약 실행을 위해 POSIX 셸 스크립트를 MLIR·LLVM 기반 네이티브 코드로 컴파일하는 프레임워크.",
         "links": "[<a href=\"https://github.com/kiungjung/Kiriko\">코드</a>]"
       },
       "onlinesam3d": {
@@ -127,6 +138,12 @@
       "watermark": {
         "links": "[<a href=\"https://openreview.net/forum?id=MS7QPrBngC\">논문</a>]"
       }
+    },
+    "lab": {
+      "kicker": "인터랙티브 랩",
+      "title": "에이전트 실험용 브라우저 게임과 인터랙티브 작업물",
+      "desc": "재현 가능한 시뮬레이션 궤적 생성을 위해 공통 window.Agent 브리지를 탑재한 브라우저 게임 7종과, 메르카토르·Equal Earth 지도를 나란히 비교하는 Map Lab을 모아두었습니다.",
+      "cta": "게임·랩 둘러보기 →"
     },
     "misc": {
       "games": "여러 종류의 Steam 게임을 <b>사는 것</b>을 좋아합니다.<br><img src=\"assets/gabe_logal_newell.jpg\" class=\"pub-image\" width=\"1280\" height=\"720\" alt=\"Steam 할인의 수호성인으로 표현한 Gabe Newell\" />",
@@ -212,7 +229,6 @@
         "desc": "<p>- 랜드마크 위치 기반 이미지 분류<br>- EfficientNet, ResNet, ResNeXt, MoCo v2 등 다양한 모델 실험<br>- 코드 공유로 이벤트 상금 수상</p>"
       },
       "spam": {
-        "links": "[<a href=\"https://github.com/kingsj0405/SRPruning\">코드</a>]",
         "desc": "<p>- <a href=\"https://campaign.naver.com/airush/\">NAVER AI Rush 2020</a> 1라운드 참가<br>- 23위로 다음 라운드 진출<br>- ResNet, EfficientNet 등 다양한 분류 모델 실험<br>- 데이터 불균형 대응을 위해 Focal Loss, Label Smoothing, Temperature Scaling 실험<br>- RAdam, CosineLRScheduler 등 optimizer/scheduler 비교</p>"
       },
       "blog": {
@@ -322,5 +338,75 @@
         "links": "[<a href=\"https://openreview.net/forum?id=MS7QPrBngC\">논문</a>]"
       }
     }
+  },
+  "games": {
+    "meta": {
+      "title": "게임·랩 | 양세종",
+      "ogTitle": "게임·랩 — 양세종 (YangSpace)",
+      "description": "공통 에이전트 브리지를 갖춘 결정론적 브라우저 게임과 인터랙티브 실험실, Codex 펫."
+    },
+    "sections": {
+      "games": "에이전트 친화 브라우저 게임",
+      "lab": "인터랙티브 랩 & 컴패니언"
+    },
+    "intro": "설치 없이 데스크톱과 모바일에서 바로 즐길 수 있는 가벼운 브라우저 게임들입니다. 각 게임에는 공통 <b>에이전트 브리지</b>(<code>window.Agent</code>)가 탑재되어 있어 헤드리스 하네스가 상태를 읽고, 합법적 행동을 열거하며, 결정론적으로 게임을 구동할 수 있습니다 — 컴퓨터 사용 에이전트 시뮬레이션 데이터 생성을 염두에 두고 만들었습니다.",
+    "tiles": {
+      "lastVote": {
+        "name": "Agentling: Last Vote",
+        "desc": "캐릭터에게 규칙 하나를 가르친 뒤, 동맹과 의심, 최후의 추방 투표가 펼쳐지는 과정을 지켜보는 게임.",
+        "flag": "AI 소셜 드라마 · 결정론적"
+      },
+      "g2048": {
+        "name": "2048",
+        "desc": "타일을 밀어 2048을 만드는 퍼즐. 4개 행동 공간, 완전 결정론적.",
+        "flag": "턴제"
+      },
+      "sokoban": {
+        "name": "소코반 (Sokoban)",
+        "desc": "모든 상자를 목표 지점으로 미는 공간 계획 퍼즐. 되돌리기 지원.",
+        "flag": "턴제"
+      },
+      "minesweeper": {
+        "name": "지뢰찾기 (Minesweeper)",
+        "desc": "9×9 보드에서 논리 추론으로 지뢰를 피하는 퍼즐. 첫 클릭 안전 보장.",
+        "flag": "턴제"
+      },
+      "dungeon": {
+        "name": "미니 던전 (Mini Dungeon)",
+        "desc": "Pixel Dungeon에서 영감을 받은 작은 턴제 로그라이크: 탐험, 전투, 하강.",
+        "flag": "턴제 · 로그라이크"
+      },
+      "unciv": {
+        "name": "Unciv",
+        "desc": "오픈소스 문명 V 리메이크를 TeaVM으로 브라우저에 포팅한 헤비급 트랙.",
+        "flag": "턴제 · 전략"
+      },
+      "tridichess": {
+        "name": "3D 체스 (Tridichess)",
+        "desc": "AI 상대, 튜토리얼, 한국어 룰북을 갖춘 스타트렉 3차원 체스.",
+        "flag": "턴제 · 3D 체스"
+      },
+      "maps": {
+        "name": "Map Lab · 지도 비교",
+        "desc": "메르카토르와 Equal Earth 투영법을 나란히 동기화해 면적·각도 왜곡을 실시간으로 측정합니다.",
+        "flag": "인터랙티브 지도 · D3"
+      },
+      "samjong": {
+        "name": "Samjong (Codex 펫)",
+        "desc": "황동 종 세 개를 단 연구 양. 실시간 스프라이트 동작을 미리 보고 Codex에 설치할 수 있습니다.",
+        "flag": "Codex Pet v2"
+      },
+      "sejongyang": {
+        "name": "세종양 (Codex 펫)",
+        "desc": "익선관과 곤룡포를 입은 양세종 외전 캐릭터. Codex 설치 프롬프트와 미리보기 제공.",
+        "flag": "Codex Pet v2"
+      },
+      "letterTalk": {
+        "name": "독자 담벼락",
+        "desc": "세종양 에세이 레터 독자들을 위한 로그인 없는 방명록과 반응 라운지.",
+        "flag": "커뮤니티 · 한국어"
+      }
+    },
+    "note": "<b>에이전트 · 데이터 생성 안내.</b> 아무 게임이나 열고 <code>window.Agent</code> API(<code>getState()</code>, <code>getActions()</code>, <code>dispatch(action)</code>, <code>reset(seed)</code>, <code>isTerminal()</code>, <code>getScore()</code>, <code>captureFrame()</code>)를 호출할 수 있습니다. 매 <code>dispatch</code>마다 <code>window</code>에 <code>agent:step</code> 이벤트가 발생하며, 턴제 설계와 시드 고정 RNG로 VLM 지연 페널티 없이 궤적을 재현할 수 있습니다."
   }
 }

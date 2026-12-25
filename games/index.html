@@ -9,30 +9,45 @@
       window.dataLayer = window.dataLayer || [];
       function gtag(){dataLayer.push(arguments);}
       gtag('js', new Date());
+
       gtag('config', 'G-P3WVFM8R4D');
     </script>
     <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-    <meta id="meta-og-title" name="title" property="og:title" content="Games — Sejong Yang (YangSpace)">
+    <meta id="meta-og-title" name="title" property="og:title" content="Games &amp; Lab — Sejong Yang (YangSpace)">
     <meta name="type" property="og:type" content="website">
-    <meta name="image" property="og:image" content="https://avatars.githubusercontent.com/u/13496612?v=4">
+    <meta name="image" property="og:image" content="https://yangspace.co.kr/assets/og-yangspace.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
     <meta id="meta-description" name="description" property="og:description"
-        content="Simple open-source browser games with a uniform agent bridge for computer-use simulation data.">
+        content="Deterministic browser games with a uniform agent bridge, plus interactive visual labs and Codex pets.">
+    <meta property="og:site_name" content="YangSpace">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:site" content="@kingsj0405_twit">
+    <meta name="twitter:creator" content="@kingsj0405_twit">
+    <meta name="twitter:title" content="Games &amp; Lab — Sejong Yang (YangSpace)">
+    <meta name="twitter:description" content="Deterministic browser games with a uniform agent bridge, plus interactive visual labs and Codex pets.">
+    <meta name="twitter:image" content="https://yangspace.co.kr/assets/og-yangspace.png">
     <meta name="author" content="Sejong Yang">
     <meta name="url" property="og:url" content="https://yangspace.co.kr/games/">
-    <link rel="shortcut icon"
-        href="https://scholar.googleusercontent.com/citations?view_op=view_photo&user=qnIiorsAAAAJ&citpid=2">
-    <title>Games — Sejong Yang</title>
-    <link rel="stylesheet" type="text/css" href="/style.css">
+    <link rel="canonical" href="https://yangspace.co.kr/games/">
+    <link rel="icon" href="/favicon.ico" sizes="any">
+    <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png">
+    <title>Games &amp; Lab | Sejong Yang</title>
+    <script>
+      (function(){try{var p=new URLSearchParams(location.search).get("lang"),s=localStorage.getItem("preferred-language"),l=(p==="ko"||p==="en")?p:((s==="ko"||s==="en")?s:((navigator.language||"").toLowerCase().indexOf("ko")===0?"ko":"en"));if(l!=="en"){document.documentElement.setAttribute("data-i18n-pending","");setTimeout(function(){document.documentElement.removeAttribute("data-i18n-pending");},450);}}catch(e){}})();
+    </script>
+    <link rel="stylesheet" type="text/css" href="/style.css?v=20261225">
     <style>
         .games-intro {
-            margin: 22px 0 8px;
+            margin: 18px 0 8px;
             color: #5e564a;
             font-size: 0.98rem;
             line-height: 1.7;
         }
         .games-grid {
             display: grid;
-            grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+            grid-template-columns: repeat(auto-fill, minmax(210px, 1fr));
             gap: 16px;
             margin-top: 18px;
         }
@@ -73,7 +88,7 @@
             font-weight: 700;
         }
         .games-note {
-            margin-top: 34px;
+            margin-top: 28px;
             padding: 16px 18px;
             border-radius: 16px;
             background: #f3eee4;
@@ -90,7 +105,7 @@
             font-size: 0.85em;
         }
     </style>
-    <script src="/assets/js/i18n.js" defer></script>
+    <script src="/assets/js/i18n.js?v=20261225" defer></script>
 </head>
 
 <body data-page="games">
@@ -98,7 +113,7 @@
         <a href="/" data-i18n="common.nav.home" data-localized-link="true">Home</a>
         <a href="/pubs" data-i18n="common.nav.publications" data-localized-link="true">Publications</a>
         <a href="/projects" data-i18n="common.nav.projects" data-localized-link="true">Projects</a>
-        <a class="active" href="/games/" data-i18n="common.nav.games" data-localized-link="true">Games</a>
+        <a class="active" href="/games/" title="Games &amp; Lab" data-i18n="common.nav.games" data-localized-link="true">Games &amp; Lab</a>
         <a href="https://blog.yangspace.co.kr/" title="Blog" data-i18n="common.nav.blog">Blog</a>
         <div class="lang-switcher" aria-label="Language switcher">
             <button type="button" data-lang-switch="ko">KO</button>
@@ -108,8 +123,8 @@
     </div>
 
     <div class="container">
-        <div class="ctitle">Games</div>
-        <p class="games-intro">
+        <div class="ctitle" data-i18n="games.sections.games">Agent-Ready Browser Games</div>
+        <p class="games-intro" data-i18n-html="games.intro">
             Simple, open-source-inspired browser games — playable on desktop &amp; mobile, no install.
             Each one ships a uniform <b>agent bridge</b> (<code>window.Agent</code>) so a headless harness can
             read state, enumerate legal actions, and drive the game deterministically — built for generating
@@ -120,77 +135,115 @@
             <a class="game-tile" href="/games/agentling/last-vote/index.html">
                 <div class="game-thumb" style="background:#11110f;color:#d8ff3e;font-family:Georgia,serif;">LV</div>
                 <div class="game-meta">
-                    <p class="game-name">Agentling: Last Vote</p>
-                    <p class="game-desc">Teach one rule to your character, then watch alliances, suspicion, and the final exile vote unfold.</p>
-                    <span class="game-flag">AI social drama · deterministic</span>
+                    <p class="game-name" data-i18n="games.tiles.lastVote.name">Agentling: Last Vote</p>
+                    <p class="game-desc" data-i18n="games.tiles.lastVote.desc">Teach one rule to your character, then watch alliances, suspicion, and the final exile vote unfold.</p>
+                    <span class="game-flag" data-i18n="games.tiles.lastVote.flag">AI social drama · deterministic</span>
                 </div>
             </a>
 
             <a class="game-tile" href="/games/2048/">
                 <div class="game-thumb" style="background:#3a4641;">2048</div>
                 <div class="game-meta">
-                    <p class="game-name">2048</p>
-                    <p class="game-desc">Slide & merge tiles to 2048. Four actions, fully deterministic.</p>
-                    <span class="game-flag">Turn-based</span>
+                    <p class="game-name" data-i18n="games.tiles.g2048.name">2048</p>
+                    <p class="game-desc" data-i18n="games.tiles.g2048.desc">Slide &amp; merge tiles to 2048. Four actions, fully deterministic.</p>
+                    <span class="game-flag" data-i18n="games.tiles.g2048.flag">Turn-based</span>
                 </div>
             </a>
 
             <a class="game-tile" href="/games/sokoban/">
                 <div class="game-thumb" style="background:#3a443e;">📦</div>
                 <div class="game-meta">
-                    <p class="game-name">Sokoban</p>
-                    <p class="game-desc">Push every box onto a target. Spatial planning, undo supported.</p>
-                    <span class="game-flag">Turn-based</span>
+                    <p class="game-name" data-i18n="games.tiles.sokoban.name">Sokoban</p>
+                    <p class="game-desc" data-i18n="games.tiles.sokoban.desc">Push every box onto a target. Spatial planning, undo supported.</p>
+                    <span class="game-flag" data-i18n="games.tiles.sokoban.flag">Turn-based</span>
                 </div>
             </a>
 
             <a class="game-tile" href="/games/minesweeper/">
                 <div class="game-thumb" style="background:#2b332f;">💣</div>
                 <div class="game-meta">
-                    <p class="game-name">Minesweeper</p>
-                    <p class="game-desc">Reveal & flag a 9×9 board. First click always safe; logical deduction.</p>
-                    <span class="game-flag">Turn-based</span>
+                    <p class="game-name" data-i18n="games.tiles.minesweeper.name">Minesweeper</p>
+                    <p class="game-desc" data-i18n="games.tiles.minesweeper.desc">Reveal &amp; flag a 9×9 board. First click always safe; logical deduction.</p>
+                    <span class="game-flag" data-i18n="games.tiles.minesweeper.flag">Turn-based</span>
                 </div>
             </a>
 
             <a class="game-tile" href="/games/pixel_dungeon/">
                 <div class="game-thumb" style="background:#28302b;">⚔️</div>
                 <div class="game-meta">
-                    <p class="game-name">Mini Dungeon</p>
-                    <p class="game-desc">A tiny turn-based roguelike (Pixel Dungeon inspired): explore, fight, descend.</p>
-                    <span class="game-flag">Turn-based · roguelike</span>
+                    <p class="game-name" data-i18n="games.tiles.dungeon.name">Mini Dungeon</p>
+                    <p class="game-desc" data-i18n="games.tiles.dungeon.desc">A tiny turn-based roguelike (Pixel Dungeon inspired): explore, fight, descend.</p>
+                    <span class="game-flag" data-i18n="games.tiles.dungeon.flag">Turn-based · roguelike</span>
                 </div>
             </a>
 
             <a class="game-tile" href="/unciv/">
                 <div class="game-thumb" style="background:#2c3a44;">🏛️</div>
                 <div class="game-meta">
-                    <p class="game-name">Unciv</p>
-                    <p class="game-desc">Open-source Civ V remake, ported to the browser (TeaVM). The heavyweight track.</p>
-                    <span class="game-flag">Turn-based · strategy</span>
+                    <p class="game-name" data-i18n="games.tiles.unciv.name">Unciv</p>
+                    <p class="game-desc" data-i18n="games.tiles.unciv.desc">Open-source Civ V remake, ported to the browser (TeaVM). The heavyweight track.</p>
+                    <span class="game-flag" data-i18n="games.tiles.unciv.flag">Turn-based · strategy</span>
                 </div>
             </a>
 
             <a class="game-tile" href="/tridichess/">
                 <div class="game-thumb" style="background:#3a2c44;">♟️</div>
                 <div class="game-meta">
-                    <p class="game-name">Tridichess</p>
-                    <p class="game-desc">3-player hexagonal chess variant. Hand-written from scratch.</p>
-                    <span class="game-flag">Turn-based · chess</span>
+                    <p class="game-name" data-i18n="games.tiles.tridichess.name">Tridichess</p>
+                    <p class="game-desc" data-i18n="games.tiles.tridichess.desc">Star Trek 3D chess with an AI opponent, tutorial, and Korean rulebook.</p>
+                    <span class="game-flag" data-i18n="games.tiles.tridichess.flag">Turn-based · 3D chess</span>
                 </div>
             </a>
         </div>
 
-        <div class="games-note">
+        <div class="games-note" data-i18n-html="games.note">
             <b>For agents / data generation.</b> Open any game and use its <code>window.Agent</code> API:
             <code>getState()</code>, <code>getActions()</code>, <code>dispatch(action)</code>,
             <code>reset(seed)</code>, <code>isTerminal()</code>, <code>getScore()</code>, <code>captureFrame()</code>.
             Every <code>dispatch</code> emits an <code>agent:step</code> event on <code>window</code>.
             Turn-based by design — VLM agents aren't penalized by latency, and seeded RNG makes trajectories reproducible.
         </div>
-    </div>
 
-    <br><br><br><br><br><br>
+        <div class="ctitle" data-i18n="games.sections.lab">Interactive Labs &amp; Companions</div>
+
+        <div class="games-grid">
+            <a class="game-tile" href="/maps/">
+                <div class="game-thumb" style="background:#233d4d;">🗺️</div>
+                <div class="game-meta">
+                    <p class="game-name" data-i18n="games.tiles.maps.name">Map Lab</p>
+                    <p class="game-desc" data-i18n="games.tiles.maps.desc">Compare Mercator and Equal Earth projections side by side with synchronized zoom and local distortion readout.</p>
+                    <span class="game-flag" data-i18n="games.tiles.maps.flag">Interactive atlas · D3</span>
+                </div>
+            </a>
+
+            <a class="game-tile" href="/pets/samjong/" data-localized-link="true">
+                <div class="game-thumb" style="background:linear-gradient(145deg,#1f2d26,#2d4438);">🐑</div>
+                <div class="game-meta">
+                    <p class="game-name" data-i18n="games.tiles.samjong.name">Samjong (Codex Pet)</p>
+                    <p class="game-desc" data-i18n="games.tiles.samjong.desc">A curious woolly research lamb wearing three brass bells — preview live sprite states and install in Codex.</p>
+                    <span class="game-flag" data-i18n="games.tiles.samjong.flag">Codex Pet v2</span>
+                </div>
+            </a>
+
+            <a class="game-tile" href="/pets/sejongyang/" data-localized-link="true">
+                <div class="game-thumb" style="background:linear-gradient(145deg,#4b1718,#7a2721);">👑</div>
+                <div class="game-meta">
+                    <p class="game-name" data-i18n="games.tiles.sejongyang.name">Sejongyang (Codex Pet)</p>
+                    <p class="game-desc" data-i18n="games.tiles.sejongyang.desc">A cheerful white sheep in an ikseongwan and red royal robe, spun off from the Sheep Three Bell logo.</p>
+                    <span class="game-flag" data-i18n="games.tiles.sejongyang.flag">Codex Pet v2</span>
+                </div>
+            </a>
+
+            <a class="game-tile" href="/letter-talk/">
+                <div class="game-thumb" style="background:#4a3b2c;">✉️</div>
+                <div class="game-meta">
+                    <p class="game-name" data-i18n="games.tiles.letterTalk.name">Reader’s Wall</p>
+                    <p class="game-desc" data-i18n="games.tiles.letterTalk.desc">Login-free Korean guestbook for readers of the Sejongyang essay letter.</p>
+                    <span class="game-flag" data-i18n="games.tiles.letterTalk.flag">Community · Korean</span>
+                </div>
+            </a>
+        </div>
+    </div>
 
     <footer>
         <div>

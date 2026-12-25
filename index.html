@@ -12,14 +12,12 @@
 
       gtag('config', 'G-P3WVFM8R4D');
     </script>
-    <!-- Google AdSense (Auto ads) -->
-    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6322306086276809"
-        crossorigin="anonymous"></script>
-    <meta name="google-adsense-account" content="ca-pub-6322306086276809">
     <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
     <meta id="meta-og-title" name="title" property="og:title" content="Sejong Yang's Homepage (YangSpace)">
     <meta name="type" property="og:type" content="website">
-    <meta name="image" property="og:image" content="https://avatars.githubusercontent.com/u/13496612?v=4">
+    <meta name="image" property="og:image" content="https://yangspace.co.kr/assets/og-yangspace.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
     <meta id="meta-description" name="description" property="og:description" content="Sejong Yang, AI Scientist at LG AI Research. Research on multimodal models and coding agents, open-source projects, and essays.">
     <meta property="og:site_name" content="YangSpace">
     <meta name="twitter:card" content="summary_large_image">
@@ -27,14 +25,19 @@
     <meta name="twitter:creator" content="@kingsj0405_twit">
     <meta name="twitter:title" content="Sejong Yang's Homepage (YangSpace)">
     <meta name="twitter:description" content="Sejong Yang, AI Scientist at LG AI Research. Research on multimodal models and coding agents, open-source projects, and essays.">
-    <meta name="twitter:image" content="https://avatars.githubusercontent.com/u/13496612?v=4">
+    <meta name="twitter:image" content="https://yangspace.co.kr/assets/og-yangspace.png">
     <meta name="author" content="Sejong Yang">
-    <meta name="url" property="og:url" content="https://yangspace.co.kr">
-    <link rel="shortcut icon"
-        href="https://scholar.googleusercontent.com/citations?view_op=view_photo&user=qnIiorsAAAAJ&citpid=2">
+    <meta name="url" property="og:url" content="https://yangspace.co.kr/">
+    <link rel="canonical" href="https://yangspace.co.kr/">
+    <link rel="icon" href="/favicon.ico" sizes="any">
+    <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png">
     <title>Sejong Yang</title>
-    <link rel="stylesheet" type="text/css" href="style.css?v=20261115-spotlight-views">
-    <script src="/assets/js/i18n.js?v=20260901-sheep-royal" defer></script>
+    <script>
+      (function(){try{var p=new URLSearchParams(location.search).get("lang"),s=localStorage.getItem("preferred-language"),l=(p==="ko"||p==="en")?p:((s==="ko"||s==="en")?s:((navigator.language||"").toLowerCase().indexOf("ko")===0?"ko":"en"));if(l!=="en"){document.documentElement.setAttribute("data-i18n-pending","");setTimeout(function(){document.documentElement.removeAttribute("data-i18n-pending");},450);}}catch(e){}})();
+    </script>
+    <link rel="stylesheet" type="text/css" href="style.css?v=20261225">
+    <script src="/assets/js/i18n.js?v=20261225" defer></script>
 </head>
 
 <body data-page="home">
@@ -42,8 +45,7 @@
         <a class="active" href="/" data-i18n="common.nav.home" data-localized-link="true">Home</a>
         <a href="/pubs" data-i18n="common.nav.publications" data-localized-link="true">Publications</a>
         <a href="/projects" data-i18n="common.nav.projects" data-localized-link="true">Projects</a>
-        <a href="/games/" title="Games" data-i18n="common.nav.games" data-localized-link="true">Games</a>
-        <a href="/#sheep-three-bell" title="Sheep Three Bell Logo" data-i18n="common.nav.sheepGallery" data-localized-link="true">Sheep Three Bell Logo</a>
+        <a href="/games/" title="Games &amp; Lab" data-i18n="common.nav.games" data-localized-link="true">Games &amp; Lab</a>
         <a href="https://blog.yangspace.co.kr/" title="Blog" data-i18n="common.nav.blog">Blog</a>
         <div class="lang-switcher" aria-label="Language switcher">
             <button type="button" data-lang-switch="ko">KO</button>
@@ -90,9 +92,14 @@
         </div>
     </div>
 
-    <hr style="margin-bottom: 25px;">
+    <hr style="margin-bottom: 22px;">
 
     <div class="container">
+        <div class="now-strip" aria-label="Current focus">
+            <span class="now-label" data-i18n="home.now.label">Now · 2026.12</span>
+            <p class="now-copy" data-i18n="home.now.copy">At EXAONE Lab, I’m focusing on video and document understanding in multimodal models alongside training data, post-training, and reproducible evaluation for long-horizon coding agents. Outside work, I write Korean essays on agents and research craft.</p>
+        </div>
+
         <section class="blog-spotlight" aria-labelledby="blog-spotlight-title">
             <div class="blog-kicker" data-i18n="home.writing.kicker">Selected writing in Korean</div>
             <h3 id="blog-spotlight-title" data-i18n="home.writing.title">On coding agents and research</h3>
@@ -175,6 +182,7 @@
             <div class="blog-actions">
                 <a class="blog-button" href="https://blog.yangspace.co.kr/" data-i18n="home.blog.cta">Read more on the blog</a>
                 <a class="blog-button blog-button-secondary" href="https://maily.so/bismute" target="_blank" rel="noopener" data-i18n="home.blog.newsletterCta">Read past issues and subscribe on Maily</a>
+                <a class="blog-button blog-button-secondary" href="/letter-talk/" data-i18n="home.blog.guestbookCta">Reader’s wall</a>
             </div>
         </section>
     </div>
@@ -323,11 +331,28 @@
     <div class="container">
         <div class="ctitle" data-i18n="home.sections.selected">Selected Publications and Projects</div>
 
-        <div class="pub" id="claude">
-            <div class="pub-title">ClaudeCODEXaone</div>
-            <div class="pub-venue" data-i18n="projects.recent.claude.label">2026 · Personal open source</div>
-            <div class="pub-authors" data-i18n="projects.recent.claude.desc">I built this set of Claude Code plugins to ask Codex and K-EXAONE to review the same design independently, then have Claude compare their answers. It also includes a tool I use to turn English drafts into Korean reports.</div>
-            <div data-i18n-html="projects.recent.claude.links">[<a href="https://github.com/kingsj0405/ClaudeCODEXaone">GitHub · setup and examples</a>]</div>
+        <div class="pub">
+            <div class="pub-title">K-EXAONE 2.0 Technical Report</div>
+            <div class="pub-venue">arXiv 2026.08</div>
+            <div class="pub-authors">
+                LG AI Research (incl. Sejong Yang, <em>Core Contributor</em>).
+            </div>
+            <p class="pub-summary" data-i18n="home.selected.kexaone2.summary">LG AI Research’s frontier foundation model report; contributed as a core contributor across multimodal and agent tracks.</p>
+            <div data-i18n-html="home.selected.kexaone2.links">
+                [<a href="https://arxiv.org/abs/2608.04505">paper</a>]
+            </div>
+        </div>
+
+        <div class="pub">
+            <div class="pub-title">EXAONE 4.5 Technical Report</div>
+            <div class="pub-venue">arXiv 2026.04</div>
+            <div class="pub-authors">
+                LG AI Research (incl. Sejong Yang, <em>Core Contributor</em>).
+            </div>
+            <p class="pub-summary" data-i18n="home.selected.exaone45.summary">Hybrid vision-language model unifying reasoning and non-reasoning in a single model.</p>
+            <div data-i18n-html="home.selected.exaone45.links">
+                [<a href="https://arxiv.org/abs/2604.08644">paper</a>] [<a href="https://huggingface.co/LGAI-EXAONE/EXAONE-4.5-33B">model</a>]
+            </div>
         </div>
 
         <div class="pub">
@@ -342,108 +367,17 @@
                 Dokyung Song, and
                 Yongjun Park.
             </div>
+            <p class="pub-summary" data-i18n="home.selected.kiriko.summary">Compiles POSIX shell scripts through MLIR and LLVM into native code for policy-constrained execution.</p>
             <div data-i18n-html="home.selected.kiriko.links">
                 [<a href="https://github.com/kiungjung/Kiriko">code</a>]
             </div>
         </div>
 
-        <div class="pub">
-            <div class="pub-title">Online Open-Vocabulary 3D Segmentation by Separating Recognition from Association</div>
-            <div class="pub-venue">NeurIPS 2026 Workshops (VLM4RWD &amp; ESR)</div>
-            <div class="pub-authors">
-                Jaehun Bang,
-                Junhee Lee,
-                Sungjune Park,
-                Sejong Yang, and
-                Kyungdon Joo.
-            </div>
-            <div data-i18n-html="home.selected.onlinesam3d.links">
-                [<a href="https://openreview.net/forum?id=6cPwbEQejO">VLM4RWD</a>] [<a href="https://neurips.cc/virtual/2026/174789">ESR</a>]
-            </div>
-        </div>
-
-        <div class="pub">
-            <div class="pub-title">K-EXAONE 2.0 Technical Report</div>
-            <div class="pub-venue">arXiv 2026.08</div>
-            <div class="pub-authors">
-                LG AI Research (incl. Sejong Yang, <em>Core Contributor</em>).
-            </div>
-            <div data-i18n-html="home.selected.kexaone2.links">
-                [<a href="https://arxiv.org/abs/2608.04505">paper</a>]
-            </div>
-        </div>
-
-        <div class="pub">
-            <div class="pub-title">EXAONE 4.5 Technical Report</div>
-            <div class="pub-venue">arXiv 2026.04</div>
-            <div class="pub-authors">
-                LG AI Research (incl. Sejong Yang, <em>Core Contributor</em>).
-            </div>
-            <div data-i18n-html="home.selected.exaone45.links">
-                [<a href="https://arxiv.org/abs/2604.08644">paper</a>]
-            </div>
-        </div>
-
-        <div class="pub">
-            <div class="pub-title">Visual Fidelity vs. Robustness: Trade-Off Analysis of Image Adversarial Watermark Mitigated by SSIM Loss</div>
-            <div class="pub-venue">ICLR 2025 Workshop on GenAI Watermarking</div>
-            <div class="pub-authors">Jiwoo Choi, Jinwoo Kim, Sejong Yang, and Seon Joo Kim.</div>
-            <div data-i18n-html="home.selected.watermark.links">[<a href="https://openreview.net/forum?id=MS7QPrBngC">paper</a>]</div>
-        </div>
-
-        <div class="pub">
-            <div class="pub-title">IF-MDM: Implicit Face Motion Diffusion Model for High-Fidelity Realtime Talking Head Generation</div>
-            <div class="pub-venue">arXiv 2024.12</div>
-            <div class="pub-authors">
-                Sejong Yang,
-                Seoung Wug Oh,
-                Yang Zhou, and
-                Seon Joo Kim.
-            </div>
-            <div data-i18n-html="home.selected.ifmdm.links">
-                [<a href="https://arxiv.org/abs/2412.04000">paper</a>]
-                [<a href="https://bit.ly/ifmdm_supplementary">supplementary for videos</a>]
-            </div>
-            <div class="pub-media">
-                <img src="assets/pub_ifmdm.png" class="pub-image" />
-            </div>
-        </div>
-
-        <div class="pub">
-            <div class="pub-title">Generating Paired Data beyond Human Face by Diffusion Feature-based Filter</div>
-            <div class="pub-venue">2023.05 - 2023.08</div>
-            <div class="pub-authors">
-                Sejong Yang,
-                Yang Zhou,
-                Seoung Wug Oh,
-                Cameron Smith, and
-                Deepali Aneja.
-            </div>
-            <div class="pub-media">
-                <img src="assets/proj_diff.png" class="pub-image" />
-            </div>
-            <div data-i18n-html="home.selected.diff.links">
-                [<a href="https://drive.google.com/file/d/1c16nwpJDdNMxjo1DaYs8aQxt5Y6ic0Sa">Technical Report</a>]
-                [<a href="https://docs.google.com/presentation/d/1DgqChQfYUq6q-PzcvZ7uGaZU3CYtSdAc0ymmF8WDGlo">Google Presentation</a>]
-            </div>
-        </div>
-
-        <div class="pub">
-            <div class="pub-title">THMM-DiT: Talking Head Motion Modeling with Diffusion Transformer</div>
-            <div class="pub-venue">2022.11 - 2023.05</div>
-            <div class="pub-authors">
-                Sejong Yang,
-                Seoung Wug Oh,
-                Yang Zhou, and
-                Seon Joo Kim.
-            </div>
-            <div class="pub-media">
-                <img src="assets/proj_thmm_dit.gif" class="pub-image" />
-            </div>
-            <div data-i18n-html="home.selected.thmm.links">
-                [<a href="https://openreview.net/forum?id=6nNO2iscsQL">Technical Report</a>]
-                [<a href="https://docs.google.com/presentation/d/1mDKLJlungPYJEK7jARTxneJoeNtD8T485c9YvLBQpSk">Google Presentation</a>]
-            </div>
+        <div class="pub" id="claude">
+            <div class="pub-title">ClaudeCODEXaone</div>
+            <div class="pub-venue" data-i18n="projects.recent.claude.label">2026 · Personal open source</div>
+            <p class="pub-summary" data-i18n="projects.recent.claude.desc">I built this set of Claude Code plugins to ask Codex and K-EXAONE to review the same design independently, then have Claude compare their answers. It also includes a tool I use to turn English drafts into Korean reports.</p>
+            <div data-i18n-html="projects.recent.claude.links">[<a href="https://github.com/kingsj0405/ClaudeCODEXaone">GitHub · setup and examples</a>]</div>
         </div>
 
         <div class="pub">
@@ -455,25 +389,29 @@
                 Seonghyeon Nam, and
                 Seon Joo Kim.
             </div>
+            <p class="pub-summary" data-i18n="home.selected.dife.summary">Dense facial correspondence across species—from humans to animals and cartoons—in a shared embedding space.</p>
             <div data-i18n-html="home.selected.dife.links">
                 [<a href="https://openreview.net/forum?id=m67FNFdgLO9">paper</a>]
                 [<a href="https://github.com/kingsj0405/DIFE">code</a>]
                 [<a href="https://yangspace.co.kr/dife/">project page</a>]
             </div>
-            <div>
-                <img src="assets/pub_dife.png" class="pub-image" />
+            <div class="pub-media">
+                <img src="assets/pub_dife.png" class="pub-image" alt="Dense Interspecies Face Embedding overview" loading="lazy" decoding="async" />
             </div>
         </div>
 
-        <div class="pub">
-            <div class="pub-title">Sheep Runner - Casual Unity Game</div>
-            <div class="pub-venue">2020 Summer</div>
-            <div class="pub-authors">
-                Sejong Yang
+        <div class="section-actions">
+            <a class="blog-button blog-button-secondary" href="/pubs" data-localized-link="true" data-i18n="home.selected.allPubs">All publications (10) →</a>
+            <a class="blog-button blog-button-secondary" href="/projects" data-localized-link="true" data-i18n="home.selected.allProjects">All projects →</a>
+        </div>
+
+        <div class="lab-callout">
+            <div>
+                <div class="blog-kicker" style="margin-bottom: 4px;" data-i18n="home.lab.kicker">Interactive Lab</div>
+                <h4 data-i18n="home.lab.title">Deterministic browser games for agents, plus interactive essays</h4>
+                <p data-i18n="home.lab.desc">Seven browser games built with a uniform window.Agent bridge for reproducible simulation trajectories, alongside the Mercator vs. Equal Earth Map Lab.</p>
             </div>
-            <div class="videowrapper">
-                <iframe width="560" height="315" src="https://www.youtube.com/embed/_CmVuDBP-tU" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
-            </div>
+            <a class="blog-button" href="/games/" data-localized-link="true" data-i18n="home.lab.cta" style="white-space: nowrap;">Explore Games &amp; Lab →</a>
         </div>
     </div>
 
