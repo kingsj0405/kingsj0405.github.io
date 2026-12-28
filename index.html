@@ -60,8 +60,8 @@
     <script>
       (function(){try{var t=localStorage.getItem("preferred-theme");if(t==="dark"){document.documentElement.setAttribute("data-theme","dark");}var p=new URLSearchParams(location.search).get("lang"),s=localStorage.getItem("preferred-language"),l=(p==="ko"||p==="en")?p:((s==="ko"||s==="en")?s:((navigator.language||"").toLowerCase().indexOf("ko")===0?"ko":"en"));if(l!=="en"){document.documentElement.setAttribute("data-i18n-pending","");setTimeout(function(){document.documentElement.removeAttribute("data-i18n-pending");},450);}}catch(e){}})();
     </script>
-    <link rel="stylesheet" type="text/css" href="style.css?v=20261225-mono">
-    <script src="/assets/js/i18n.js?v=20261229" defer></script>
+    <link rel="stylesheet" type="text/css" href="style.css?v=20261229-2col">
+    <script src="/assets/js/i18n.js?v=20261229-2col" defer></script>
 </head>
 
 <body data-page="home">
@@ -135,78 +135,69 @@
             <p class="blog-note" data-i18n="home.blog.note">
                 The essays themselves are Korean only. If you would like to read them in English, just turn on your browser's translate feature.
             </p>
-            <div class="blog-list">
-                <a class="blog-entry" href="https://blog.yangspace.co.kr/d58aa90e-f6e2-4348-95cf-5328028e2d44">
-                    <span class="blog-date" data-i18n="home.writing.nexttoken.tag">Agents</span>
-                    <span class="blog-entry-copy">
-                        <strong data-i18n="home.writing.nexttoken.title">Why Calling AI a Next-Token Predictor Is Now Insufficient and Risky</strong>
-                        <span data-i18n="home.writing.nexttoken.desc">2026's compute, security boundaries, and the AI of 2027, seen through three layers from Feynman's magnet.</span>
-                    </span>
-                    <span class="blog-arrow" aria-hidden="true">↗</span>
-                </a>
-                <a class="blog-entry" href="https://blog.yangspace.co.kr/42da7851-e747-81d9-9bd0-e0db85fee1de">
-                    <span class="blog-date" data-i18n="home.writing.infra.tag">Infrastructure</span>
-                    <span class="blog-entry-copy">
-                        <strong data-i18n="home.writing.infra.title">The Model Is a Year Behind; the Infrastructure Is Decades Behind</strong>
-                        <span data-i18n="home.writing.infra.desc">From Google's periodic table and KF-21's flight-test range to a single order on an air-gapped network.</span>
-                    </span>
-                    <span class="blog-arrow" aria-hidden="true">↗</span>
-                </a>
-                <a class="blog-entry" href="https://blog.yangspace.co.kr/42aa7851-e747-81f3-91ec-efcf4e02c88d">
-                    <span class="blog-date" data-i18n="home.writing.secretary.tag">Governance</span>
-                    <span class="blog-entry-copy">
-                        <strong data-i18n="home.writing.secretary.title">After the Computer Arrived, I Ended Up Doing the Secretary's Work</strong>
-                        <span data-i18n="home.writing.secretary.desc">In an age that verifies the Riemann Hypothesis in 48 hours, the friction of energy and institutions is what still holds us back.</span>
-                    </span>
-                    <span class="blog-arrow" aria-hidden="true">↗</span>
-                </a>
-            </div>
-            <details style="margin-top: 18px;">
-                <summary style="cursor: pointer;" data-i18n="home.writing.popular">Most-read essays and page views</summary>
-                <div class="blog-kicker" data-i18n="home.blog.kicker">View-count ranking</div>
-                <h3 id="blog-ranking-title" data-i18n="home.blog.title">Best-Sellers! And Yes, Here Are the View Counts</h3>
-                <p class="blog-intro" data-i18n="home.blog.intro">
-                    339 page views on the blog over the last 28 days (Dec 1–28) · as of Dec 29, 2026 · ordered by Google Analytics (GA4). Each entry shows its 28-day views and its share of all blog page views.
-                </p>
-                <div class="blog-list">
-                    <a class="blog-entry" href="https://blog.yangspace.co.kr/348a7851-e747-8046-9ff0-f19fabaaafe3">
-                        <time class="blog-date" datetime="2026-04-26">2026.04.26</time>
-                        <span class="blog-entry-copy">
-                            <strong data-i18n="home.blog.entries.inhwaweon.title">Notes from a Talking Potato Ph.D.: Four Nights and Five Days at LG Inhwaweon</strong>
-                            <span data-i18n="home.blog.entries.inhwaweon.subtitle">What a career-hire onboarding program left behind — the place and the people more than the lectures.</span>
-                        </span>
-                        <span class="blog-views" data-i18n="home.blog.entries.inhwaweon.views">68 views · 20%</span>
-                        <span class="blog-arrow" aria-hidden="true">↗</span>
-                    </a>
-                    <a class="blog-entry" href="https://blog.yangspace.co.kr/42aa7851-e747-81f3-91ec-efcf4e02c88d">
-                        <time class="blog-date" datetime="2026-12-03">2026.12.03</time>
-                        <span class="blog-entry-copy">
-                            <strong data-i18n="home.blog.entries.secretary.title">After the Computer Arrived, I Ended Up Doing the Secretary's Work</strong>
-                            <span data-i18n="home.blog.entries.secretary.subtitle">In an age that checks the Riemann Hypothesis in 48 hours, the friction of energy and institutions is what still holds us back.</span>
-                        </span>
-                        <span class="blog-views" data-i18n="home.blog.entries.secretary.views">21 views · 6%</span>
-                        <span class="blog-arrow" aria-hidden="true">↗</span>
-                    </a>
-                    <a class="blog-entry" href="https://blog.yangspace.co.kr/41aa7851-e747-8158-8d7a-f633b6414afb">
-                        <time class="blog-date" datetime="2026-11-16">2026.11.16</time>
-                        <span class="blog-entry-copy">
-                            <strong data-i18n="home.blog.entries.sohak.title">Not the Great Learning but the Small Learning</strong>
-                            <span data-i18n="home.blog.entries.sohak.subtitle">A letter to everyone three days before the college entrance exam, in the age of the AI mid-level ninja.</span>
-                        </span>
-                        <span class="blog-views" data-i18n="home.blog.entries.sohak.views">12 views · 4%</span>
-                        <span class="blog-arrow" aria-hidden="true">↗</span>
-                    </a>
-                    <a class="blog-entry" href="https://blog.yangspace.co.kr/2d7a7851-e747-8022-b343-daef51d0456f">
-                        <time class="blog-date" datetime="2025-12-28">2025.12.28</time>
-                        <span class="blog-entry-copy">
-                            <strong data-i18n="home.blog.entries.yearReview.title">2025 in Review, and Plans for 2026</strong>
-                            <span data-i18n="home.blog.entries.yearReview.subtitle">A year of career doubt and a job search, and what I decided to do next.</span>
-                        </span>
-                        <span class="blog-views" data-i18n="home.blog.entries.yearReview.views">8 views · 2%</span>
-                        <span class="blog-arrow" aria-hidden="true">↗</span>
-                    </a>
+            <div class="blog-columns">
+                <div class="blog-column blog-column-latest">
+                    <div class="blog-col-head">
+                        <h4 class="blog-col-title" id="blog-latest-title" data-i18n="home.writing.latest">Latest</h4>
+                    </div>
+                    <div class="blog-list">
+                        <a class="blog-entry blog-entry-latest" href="https://blog.yangspace.co.kr/d58aa90e-f6e2-4348-95cf-5328028e2d44">
+                            <span class="blog-tag" data-i18n="home.writing.nexttoken.tag">Agents</span>
+                            <strong class="blog-title" data-i18n="home.writing.nexttoken.title">Why Calling AI a Next-Token Predictor Is Now Insufficient and Risky</strong>
+                            <span class="blog-desc" data-i18n="home.writing.nexttoken.desc">2026's compute, security boundaries, and the AI of 2027, seen through three layers from Feynman's magnet.</span>
+                            <span class="blog-arrow" aria-hidden="true">↗</span>
+                        </a>
+                        <a class="blog-entry blog-entry-latest" href="https://blog.yangspace.co.kr/42da7851-e747-81d9-9bd0-e0db85fee1de">
+                            <span class="blog-tag" data-i18n="home.writing.infra.tag">Infrastructure</span>
+                            <strong class="blog-title" data-i18n="home.writing.infra.title">The Model Is a Year Behind; the Infrastructure Is Decades Behind</strong>
+                            <span class="blog-desc" data-i18n="home.writing.infra.desc">From Google's periodic table and KF-21's flight-test range to a single order on an air-gapped network.</span>
+                            <span class="blog-arrow" aria-hidden="true">↗</span>
+                        </a>
+                        <a class="blog-entry blog-entry-latest" href="https://blog.yangspace.co.kr/42aa7851-e747-81f3-91ec-efcf4e02c88d">
+                            <span class="blog-tag" data-i18n="home.writing.secretary.tag">Governance</span>
+                            <strong class="blog-title" data-i18n="home.writing.secretary.title">After the Computer Arrived, I Ended Up Doing the Secretary's Work</strong>
+                            <span class="blog-desc" data-i18n="home.writing.secretary.desc">In an age that verifies the Riemann Hypothesis in 48 hours, the friction of energy and institutions is what still holds us back.</span>
+                            <span class="blog-arrow" aria-hidden="true">↗</span>
+                        </a>
+                    </div>
                 </div>
-            </details>
+                <div class="blog-column blog-column-popular">
+                    <div class="blog-col-head">
+                        <h4 class="blog-col-title" id="blog-popular-title" data-i18n="home.writing.popular">Popular</h4>
+                    </div>
+                    <ol class="blog-list blog-list-popular" aria-labelledby="blog-popular-title">
+                        <li>
+                            <a class="blog-entry blog-entry-popular" href="https://blog.yangspace.co.kr/348a7851-e747-8046-9ff0-f19fabaaafe3">
+                                <span class="blog-rank" aria-hidden="true">01</span>
+                                <strong class="blog-title" data-i18n="home.blog.entries.inhwaweon.title">Notes from a Talking Potato Ph.D.: Four Nights and Five Days at LG Inhwaweon</strong>
+                                <span class="blog-views" data-i18n="home.blog.entries.inhwaweon.views">68 views · 20%</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a class="blog-entry blog-entry-popular" href="https://blog.yangspace.co.kr/42aa7851-e747-81f3-91ec-efcf4e02c88d">
+                                <span class="blog-rank" aria-hidden="true">02</span>
+                                <strong class="blog-title" data-i18n="home.blog.entries.secretary.title">After the Computer Arrived, I Ended Up Doing the Secretary's Work</strong>
+                                <span class="blog-views" data-i18n="home.blog.entries.secretary.views">21 views · 6%</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a class="blog-entry blog-entry-popular" href="https://blog.yangspace.co.kr/41aa7851-e747-8158-8d7a-f633b6414afb">
+                                <span class="blog-rank" aria-hidden="true">03</span>
+                                <strong class="blog-title" data-i18n="home.blog.entries.sohak.title">Not the Great Learning but the Small Learning</strong>
+                                <span class="blog-views" data-i18n="home.blog.entries.sohak.views">12 views · 4%</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a class="blog-entry blog-entry-popular" href="https://blog.yangspace.co.kr/2d7a7851-e747-8022-b343-daef51d0456f">
+                                <span class="blog-rank" aria-hidden="true">04</span>
+                                <strong class="blog-title" data-i18n="home.blog.entries.yearReview.title">2025 in Review, and Plans for 2026</strong>
+                                <span class="blog-views" data-i18n="home.blog.entries.yearReview.views">8 views · 2%</span>
+                            </a>
+                        </li>
+                    </ol>
+                    <p class="blog-criteria" data-i18n="home.blog.criteria">Last 28 days (Dec 1–28) · 339 blog page views · GA4</p>
+                </div>
+            </div>
 
             <div class="blog-actions">
                 <a class="blog-button" href="https://blog.yangspace.co.kr/" data-i18n="home.blog.cta">Read more on the blog</a>

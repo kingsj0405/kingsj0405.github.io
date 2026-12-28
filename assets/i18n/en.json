@@ -30,9 +30,7 @@
       "copy": "At EXAONE Lab, I’m focusing on video and document understanding in multimodal models alongside training data, post-training, and reproducible evaluation for long-horizon coding agents. Outside work, I write Korean essays on agents and research craft."
     },
     "blog": {
-      "kicker": "View-count ranking",
-      "title": "Best-Sellers! And Yes, Here Are the View Counts",
-      "intro": "339 page views on the blog over the last 28 days (Dec 1–28) · as of Dec 29, 2026 · ordered by Google Analytics (GA4). The number beside each essay is its 28-day views and its share of all blog page views.",
+      "criteria": "Last 28 days (Dec 1–28) · 339 blog page views · GA4",
       "cta": "Read more on the blog",
       "newsletterCta": "Read past issues and subscribe on Maily",
       "entries": {
@@ -166,7 +164,8 @@
     "writing": {
       "kicker": "Selected writing in Korean",
       "title": "On coding agents and research",
-      "popular": "Most-read essays and page views",
+      "latest": "Latest",
+      "popular": "Popular",
       "nexttoken": {
         "tag": "Agents",
         "title": "Why Calling AI a Next-Token Predictor Is Now Insufficient and Risky",

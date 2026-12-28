@@ -3,10 +3,10 @@
     var THEME_KEY = "preferred-theme";
     var QUERY_KEY = "lang";
     var SUPPORTED_LANGUAGES = ["ko", "en"];
-    var ASSET_VERSION = "20261229";
+    var ASSET_VERSION = "20261229-2col";
     var SITE_META = {
         createdYear: 2020,
-        updatedIso: "2026-12-29T02:45:00+09:00"
+        updatedIso: "2026-12-29T02:55:00+09:00"
     };
     var BIBTEX = {
         kexaone2: "@article{lgai2026kexaone2,\n  title={K-EXAONE 2.0 Technical Report},\n  author={{LG AI Research}},\n  journal={arXiv preprint arXiv:2608.04505},\n  year={2026}\n}",
