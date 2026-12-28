@@ -23,7 +23,6 @@ All essays are written in Korean; titles are given as published.
 - [Publications](https://yangspace.co.kr/pubs): full publication list with venues and paper/code links.
 - [Projects](https://yangspace.co.kr/projects): open-source tools, research, and engineering projects, including ClaudeCODEXaone and Kiriko.
 - [Games and toys](https://yangspace.co.kr/games/): small browser games built for fun (2048, Sokoban, Minesweeper, Pixel Dungeon, Agentling: Last Vote).
-- [Reader's wall](https://yangspace.co.kr/letter-talk/): a login-free guestbook for readers of the essay letter (Korean).
 - [Map projections explorer](https://yangspace.co.kr/maps/): interactive comparison of Mercator and Equal Earth projections.
 - [3D chess rules](https://yangspace.co.kr/tridichess/): Star Trek 3D chess with a Korean rulebook.
 
