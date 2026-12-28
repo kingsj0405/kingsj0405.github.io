@@ -35,7 +35,6 @@
       "intro": "최근 1개월 1,166 PV · 2026.12.03 기준 · 우피 콘솔 조회수 순. 카드 옆 숫자는 이 글의 1개월 조회수와 전체 페이지뷰 대비 비중입니다.",
       "cta": "블로그에서 더 읽기",
       "newsletterCta": "메일리에서 지난 호 보기 · 구독",
-      "guestbookCta": "독자 담벼락",
       "entries": {
         "sohak": {
           "title": "대학이 아니라 소학",
@@ -400,11 +399,6 @@
         "name": "세종양 (Codex 펫)",
         "desc": "익선관과 곤룡포를 입은 양세종 외전 캐릭터. Codex 설치 프롬프트와 미리보기 제공.",
         "flag": "Codex Pet v2"
-      },
-      "letterTalk": {
-        "name": "독자 담벼락",
-        "desc": "세종양 에세이 레터 독자들을 위한 로그인 없는 방명록과 반응 라운지.",
-        "flag": "커뮤니티 · 한국어"
       }
     },
     "note": "<b>에이전트 · 데이터 생성 안내.</b> 아무 게임이나 열고 <code>window.Agent</code> API(<code>getState()</code>, <code>getActions()</code>, <code>dispatch(action)</code>, <code>reset(seed)</code>, <code>isTerminal()</code>, <code>getScore()</code>, <code>captureFrame()</code>)를 호출할 수 있습니다. 매 <code>dispatch</code>마다 <code>window</code>에 <code>agent:step</code> 이벤트가 발생하며, 턴제 설계와 시드 고정 RNG로 VLM 지연 페널티 없이 궤적을 재현할 수 있습니다."
