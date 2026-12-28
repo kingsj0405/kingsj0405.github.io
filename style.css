@@ -598,7 +598,7 @@ h3 {
     transform: translate(2px, -2px);
 }
 
-/* Popular column: rank + title + views/share badge */
+/* Popular column: rank + title + quiet arrow */
 .blog-entry-popular {
     display: grid;
     grid-template-columns: 20px minmax(0, 1fr) auto;
@@ -623,25 +623,10 @@ h3 {
     line-height: 1.45;
 }
 
-.blog-views {
-    align-self: start;
-    padding: 2px 7px;
-    border: 1px solid var(--border);
-    border-radius: 3px;
-    background: var(--surface);
-    color: var(--ink-2);
-    font-family: var(--font-mono);
-    font-size: 11px;
-    font-variant-numeric: tabular-nums;
-    line-height: 1.5;
-    white-space: nowrap;
-    transition: border-color 0.14s ease, color 0.14s ease;
-}
-
-.blog-entry:hover .blog-views,
-.blog-entry:focus-visible .blog-views {
-    border-color: var(--border-strong);
-    color: var(--ink);
+.blog-entry-popular .blog-arrow {
+    grid-column: 3;
+    grid-row: 1;
+    justify-self: end;
 }
 
 .blog-criteria {

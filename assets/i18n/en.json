@@ -30,29 +30,25 @@
       "copy": "At EXAONE Lab, I’m focusing on video and document understanding in multimodal models alongside training data, post-training, and reproducible evaluation for long-horizon coding agents. Outside work, I write Korean essays on agents and research craft."
     },
     "blog": {
-      "criteria": "Last 28 days (Dec 1–28) · 339 blog page views · GA4",
+      "criteria": "Ranked by blog traffic · Last 28 days (Dec 1–28)",
       "cta": "Read more on the blog",
       "newsletterCta": "Read past issues and subscribe on Maily",
       "entries": {
         "inhwaweon": {
           "title": "Notes from a Talking Potato Ph.D.: Four Nights and Five Days at LG Inhwaweon",
-          "subtitle": "What a career-hire onboarding program left behind — the place and the people more than the lectures.",
-          "views": "68 views · 20%"
+          "subtitle": "What a career-hire onboarding program left behind — the place and the people more than the lectures."
         },
         "secretary": {
           "title": "After the Computer Arrived, I Ended Up Doing the Secretary's Work",
-          "subtitle": "In an age that checks the Riemann Hypothesis in 48 hours, the friction of energy and institutions is what still holds us back.",
-          "views": "21 views · 6%"
+          "subtitle": "In an age that checks the Riemann Hypothesis in 48 hours, the friction of energy and institutions is what still holds us back."
         },
         "sohak": {
           "title": "Not the Great Learning but the Small Learning",
-          "subtitle": "A letter to everyone three days before the college entrance exam, in the age of the AI mid-level ninja.",
-          "views": "12 views · 4%"
+          "subtitle": "A letter to everyone three days before the college entrance exam, in the age of the AI mid-level ninja."
         },
         "yearReview": {
           "title": "2025 in Review, and Plans for 2026",
-          "subtitle": "A year of career doubt and a job search, and what I decided to do next.",
-          "views": "8 views · 2%"
+          "subtitle": "A year of career doubt and a job search, and what I decided to do next."
         }
       },
       "note": "The essays themselves are Korean only. If you would like to read them in English, just turn on your browser's translate feature."
