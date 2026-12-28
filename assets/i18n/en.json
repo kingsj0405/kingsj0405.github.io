@@ -35,7 +35,6 @@
       "intro": "1,166 page views over the last month · as of Dec 3, 2026 · ordered by the Oopy console. The number beside each essay is its 1-month views and its share of all page views.",
       "cta": "Read more on the blog",
       "newsletterCta": "Read past issues and subscribe on Maily",
-      "guestbookCta": "Reader’s wall",
       "entries": {
         "sohak": {
           "title": "Not the Great Learning but the Small Learning",
@@ -400,11 +399,6 @@
         "name": "Sejongyang (Codex Pet)",
         "desc": "A cheerful white sheep in an ikseongwan and red royal robe, spun off from the Sheep Three Bell logo.",
         "flag": "Codex Pet v2"
-      },
-      "letterTalk": {
-        "name": "Reader’s Wall",
-        "desc": "Login-free Korean guestbook for readers of the Sejongyang essay letter.",
-        "flag": "Community · Korean"
       }
     },
     "note": "<b>For agents / data generation.</b> Open any game and use its <code>window.Agent</code> API: <code>getState()</code>, <code>getActions()</code>, <code>dispatch(action)</code>, <code>reset(seed)</code>, <code>isTerminal()</code>, <code>getScore()</code>, <code>captureFrame()</code>. Every <code>dispatch</code> emits an <code>agent:step</code> event on <code>window</code>. Turn-based by design — VLM agents aren't penalized by latency, and seeded RNG makes trajectories reproducible."
