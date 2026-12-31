@@ -1283,6 +1283,7 @@ html[data-theme="dark"] .ico img {
 }
 
 .sheep-red-edition {
+    scroll-margin-top: 84px;
     margin-top: 20px;
     padding-top: 20px;
     border-top: 1px solid var(--border);
