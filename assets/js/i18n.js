@@ -3,7 +3,7 @@
     var THEME_KEY = "preferred-theme";
     var QUERY_KEY = "lang";
     var SUPPORTED_LANGUAGES = ["ko", "en"];
-    var ASSET_VERSION = "20261229-noviews";
+    var ASSET_VERSION = "20270102-share";
     var SITE_META = {
         createdYear: 2020,
         updatedIso: "2026-12-29T02:55:00+09:00"

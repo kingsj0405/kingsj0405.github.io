@@ -12,7 +12,9 @@
     "footer": {
       "hostedBy": "Hosted by",
       "lastUpdated": "Last updated"
-    }
+    },
+    "share": "Share",
+    "linkCopied": "Link copied"
   },
   "home": {
     "meta": {

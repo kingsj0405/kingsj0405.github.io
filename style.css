@@ -1618,3 +1618,59 @@ footer a {
     margin-top: 4px;
     color: var(--subtle);
 }
+
+/* Share buttons & section permalinks */
+.share-actions {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.share-button {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    padding: 5px 12px;
+    border: 1px solid var(--border);
+    border-radius: 999px;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: var(--font-mono);
+    font-size: 11.5px;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    cursor: pointer;
+    transition: border-color 140ms ease, background 140ms ease, color 140ms ease;
+}
+
+.share-button:hover,
+.share-button:focus-visible {
+    border-color: var(--ink);
+}
+
+.share-button-red {
+    border-color: var(--red-edition);
+    color: var(--red-edition);
+}
+
+.share-button-red:hover,
+.share-button-red:focus-visible {
+    background: var(--red-edition-solid);
+    border-color: var(--red-edition-solid);
+    color: #ffffff;
+}
+
+.ctitle .section-permalink:hover .anchor-mark,
+.ctitle .section-permalink:focus-visible .anchor-mark,
+.blog-spotlight h3 .section-permalink:hover .anchor-mark,
+.blog-spotlight h3 .section-permalink:focus-visible .anchor-mark,
+.sheep-red-edition h4 .section-permalink:hover .anchor-mark,
+.sheep-red-edition h4 .section-permalink:focus-visible .anchor-mark,
+.sheep-red-edition:target .anchor-mark {
+    opacity: 0.7;
+}
+
+#writing, #selected, #miscellanies, #games, #lab {
+    scroll-margin-top: 68px;
+}

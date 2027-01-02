@@ -12,7 +12,9 @@
     "footer": {
       "hostedBy": "호스팅:",
       "lastUpdated": "마지막 업데이트"
-    }
+    },
+    "share": "공유",
+    "linkCopied": "링크 복사됨"
   },
   "home": {
     "meta": {

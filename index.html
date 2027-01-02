@@ -60,8 +60,9 @@
     <script>
       (function(){try{var t=localStorage.getItem("preferred-theme");if(t==="dark"){document.documentElement.setAttribute("data-theme","dark");}var p=new URLSearchParams(location.search).get("lang"),s=localStorage.getItem("preferred-language"),l=(p==="ko"||p==="en")?p:((s==="ko"||s==="en")?s:((navigator.language||"").toLowerCase().indexOf("ko")===0?"ko":"en"));if(l!=="en"){document.documentElement.setAttribute("data-i18n-pending","");setTimeout(function(){document.documentElement.removeAttribute("data-i18n-pending");},450);}}catch(e){}})();
     </script>
-    <link rel="stylesheet" type="text/css" href="style.css?v=20270101-redsheep2">
-    <script src="/assets/js/i18n.js?v=20270101-redsheep" defer></script>
+    <link rel="stylesheet" type="text/css" href="style.css?v=20270102-share">
+    <script src="/assets/js/i18n.js?v=20270102-share" defer></script>
+    <script src="/assets/js/share.js?v=20270102-share" defer></script>
 </head>
 
 <body data-page="home">
@@ -129,9 +130,9 @@
             <p class="now-copy" data-i18n="home.now.copy">At EXAONE Lab, I’m focusing on video and document understanding in multimodal models alongside training data, post-training, and reproducible evaluation for long-horizon coding agents. Outside work, I write Korean essays on agents and research craft.</p>
         </div>
 
-        <section class="blog-spotlight" aria-labelledby="blog-spotlight-title">
+        <section id="writing" class="blog-spotlight" aria-labelledby="blog-spotlight-title">
             <div class="blog-kicker" data-i18n="home.writing.kicker">Selected writing in Korean</div>
-            <h3 id="blog-spotlight-title" data-i18n="home.writing.title">On coding agents and research</h3>
+            <h3 id="blog-spotlight-title"><a class="section-permalink" href="#writing"><span data-i18n="home.writing.title">On coding agents and research</span><span class="anchor-mark" aria-hidden="true"> #</span></a></h3>
             <p class="blog-note" data-i18n="home.blog.note">
                 The essays themselves are Korean only. If you would like to read them in English, just turn on your browser's translate feature.
             </p>
@@ -348,7 +349,7 @@
     </div>
 
     <div class="container">
-        <div class="ctitle" data-i18n="home.sections.selected">Selected Publications and Projects</div>
+        <div class="ctitle" id="selected"><a class="section-permalink" href="#selected"><span data-i18n="home.sections.selected">Selected Publications and Projects</span><span class="anchor-mark" aria-hidden="true"> #</span></a></div>
 
         <div class="pub">
             <div class="pub-title">K-EXAONE 2.0 Technical Report</div>
@@ -441,7 +442,7 @@
     </div>
 
     <div class="container">
-        <div class="ctitle" data-i18n="home.sections.misc">Miscellanies</div>
+        <div class="ctitle" id="miscellanies"><a class="section-permalink" href="#miscellanies"><span data-i18n="home.sections.misc">Miscellanies</span><span class="anchor-mark" aria-hidden="true"> #</span></a></div>
         <ul class="misc-list">
             <li data-i18n-html="home.misc.games">
                 I enjoy <b>buying</b> many kinds of steam games.<br><img src="assets/gabe_logal_newell.jpg" class="pub-image" />
@@ -465,7 +466,7 @@
                     </h3>
                     <p data-i18n="home.misc.universeIntro">A personal logo experiment grew into Samjong and Sejongyang—two small animated companions with their own stories.</p>
                 </div>
-                <span data-i18n="home.misc.sheepGalleryHint">Click an image to view the original.</span>
+                <span class="share-actions"><span data-i18n="home.misc.sheepGalleryHint">Click an image to view the original.</span><button class="share-button " type="button" data-share-url="https://yangspace.co.kr/#sheep-three-bell" data-share-title="Sheep Three Bell" data-share-text="양세종(Sheep Three Bell) 로고와 Codex 펫 삼종이·세종양"><span aria-hidden="true">↗</span> <span data-i18n="common.share">Share</span></button></span>
             </div>
 
             <div class="sheep-universe-layout">
@@ -549,10 +550,10 @@
                             <span class="sheep-red-edition-badge" data-i18n="home.misc.redEditionBadge">2027 · Year of the Red Sheep</span>
                             <span data-i18n="home.misc.redEditionKicker">Red Sheep Edition</span>
                         </div>
-                        <h4 id="sheep-red-edition-title" data-i18n="home.misc.redEditionTitle">Red Sheep edition logos</h4>
+                        <h4 id="sheep-red-edition-title"><a class="section-permalink" href="#red-sheep-2027"><span data-i18n="home.misc.redEditionTitle">Red Sheep edition logos</span><span class="anchor-mark" aria-hidden="true"> #</span></a></h4>
                         <p data-i18n="home.misc.redEditionIntro">Four new Sheep Three Bell logos for 2027, the Year of the Red Sheep — a crimson fleece and three golden bells.</p>
                     </div>
-                    <span data-i18n="home.misc.sheepGalleryHint">Click an image to view the original.</span>
+                    <span class="share-actions"><span data-i18n="home.misc.sheepGalleryHint">Click an image to view the original.</span><button class="share-button share-button-red" type="button" data-share-url="https://yangspace.co.kr/red-sheep-2027/" data-share-title="2027 붉은 양 에디션 | Sheep Three Bell" data-share-text="2027년 정미년을 맞아 만든 양세종(Sheep Three Bell) 붉은 양 로고 4종"><span aria-hidden="true">↗</span> <span data-i18n="common.share">Share</span></button></span>
                 </div>
                 <div class="sheep-red-edition-grid">
                     <a class="sheep-red-edition-card" href="assets/sheep-three-bell-2027/red-sheep-2027-01-minimal.webp" target="_blank" rel="noopener">

@@ -40,8 +40,9 @@
     <script>
       (function(){try{var t=localStorage.getItem("preferred-theme");if(t==="dark"){document.documentElement.setAttribute("data-theme","dark");}var p=new URLSearchParams(location.search).get("lang"),s=localStorage.getItem("preferred-language"),l=(p==="ko"||p==="en")?p:((s==="ko"||s==="en")?s:((navigator.language||"").toLowerCase().indexOf("ko")===0?"ko":"en"));if(l!=="en"){document.documentElement.setAttribute("data-i18n-pending","");setTimeout(function(){document.documentElement.removeAttribute("data-i18n-pending");},450);}}catch(e){}})();
     </script>
-    <link rel="stylesheet" type="text/css" href="/style.css?v=20261225-mono">
-    <script src="/assets/js/i18n.js?v=20261225-mono" defer></script>
+    <link rel="stylesheet" type="text/css" href="/style.css?v=20270102-share">
+    <script src="/assets/js/i18n.js?v=20270102-share" defer></script>
+    <script src="/assets/js/share.js?v=20270102-share" defer></script>
 </head>
 
 <body data-page="games">
@@ -66,7 +67,7 @@
     </nav>
 
     <div class="container">
-        <div class="ctitle" data-i18n="games.sections.games">Agent-Ready Browser Games</div>
+        <div class="ctitle" id="games"><a class="section-permalink" href="#games"><span data-i18n="games.sections.games">Agent-Ready Browser Games</span><span class="anchor-mark" aria-hidden="true"> #</span></a></div>
         <p class="games-intro" data-i18n-html="games.intro">
             Simple, open-source-inspired browser games — playable on desktop &amp; mobile, no install.
             Each one ships a uniform <b>agent bridge</b> (<code>window.Agent</code>) so a headless harness can
@@ -147,7 +148,7 @@
             Turn-based by design — VLM agents aren't penalized by latency, and seeded RNG makes trajectories reproducible.
         </div>
 
-        <div class="ctitle" data-i18n="games.sections.lab">Interactive Labs &amp; Companions</div>
+        <div class="ctitle" id="lab"><a class="section-permalink" href="#lab"><span data-i18n="games.sections.lab">Interactive Labs &amp; Companions</span><span class="anchor-mark" aria-hidden="true"> #</span></a></div>
 
         <div class="games-grid">
             <a class="game-tile" href="/maps/">
